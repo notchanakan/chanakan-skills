@@ -1,0 +1,2988 @@
+{
+  "name": "chanakan-skills",
+  "owner": {
+    "name": "notchanakan"
+  },
+  "metadata": {
+    "description": "A curated index of Claude Code plugins. Every entry installs from its original author's repository."
+  },
+  "plugins": [
+    {
+      "name": "adb-mcp",
+      "description": "Drive an Android emulator or device over adb: screenshot, inspect UI, tap, type, build and test.",
+      "category": "mobile-game",
+      "homepage": "https://github.com/iksnerd/adb-mcp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/iksnerd/adb-mcp.git",
+        "path": "plugin/adb-mcp"
+      }
+    },
+    {
+      "name": "adspirer-advertising-agent",
+      "description": "Run Google Ads, Meta (Facebook and Instagram) Ads, TikTok Ads, LinkedIn Ads, Microsoft Advertising (Bing), Amazon Ads, Walmart Connect and ChatGPT Ads from Claude through Adspirer's hosted MCP...",
+      "category": "marketing",
+      "homepage": "https://github.com/Adspirer/adspirer-claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Adspirer/adspirer-claude-plugin.git"
+      }
+    },
+    {
+      "name": "advisory-council",
+      "description": "Convene an advisory board of stakeholder personas on a product, business, technical, policy or research decision: dossier, independent Round 1, fact-check addenda, tally, Round 2 vote,...",
+      "category": "business",
+      "homepage": "https://github.com/nzanepro/tvr-skills-agent-advisory-council",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nzanepro/tvr-skills-agent-advisory-council.git"
+      }
+    },
+    {
+      "name": "agency-mcp",
+      "description": "Run a marketing agency from Claude: client audits with one-step fixes, weekly change reviews, SEO audits, keyword research, on-page content, Google Ads and Meta Ads management, CRM follow-up and...",
+      "category": "marketing",
+      "homepage": "https://github.com/agency-autopilot/agency-mcp-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agency-autopilot/agency-mcp-plugin.git"
+      }
+    },
+    {
+      "name": "agent-engineering",
+      "description": "A playbook for coding agents: plan changes, implement with checks, review independently, and publish within your limits.",
+      "category": "coding",
+      "homepage": "https://github.com/otaviobarros/agent-engineering",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/otaviobarros/agent-engineering.git"
+      }
+    },
+    {
+      "name": "agentvfx",
+      "description": "Agent-directed, music-reactive VFX clips: the agent writes an FX score, the agentvfx engine (from npm) renders WebGL2 templates with optional Blender plates, audits every frame for flashes, and...",
+      "category": "media",
+      "homepage": "https://github.com/wjgoarxiv/agentvfx-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wjgoarxiv/agentvfx-plugin.git"
+      }
+    },
+    {
+      "name": "ai-employees",
+      "description": "Hire any of eight open source AI Employees into a local folder: GTM Engineer, SEO/AEO, Web Dev, Social Media, Ad Manager, Sales, Customer Satisfaction and Chief of Staff. Each one is a folder of...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/markfulton/ai-employees",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/markfulton/ai-employees.git"
+      }
+    },
+    {
+      "name": "ai-governance-legal",
+      "description": "Triages proposed AI use cases against your registry, runs impact assessments across the regimes in scope, reviews vendor AI terms for training-on-data and liability gaps, and keeps your AI policy...",
+      "category": "legal",
+      "homepage": "https://github.com/anthropics/claude-for-legal",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-for-legal.git",
+        "path": "ai-governance-legal"
+      }
+    },
+    {
+      "name": "amadeus-travel-builder",
+      "description": "Build applications including travel-related capabilities on live Amadeus data with Amadeus Travel Builder APIs. Expose flight search, tour and activity recommendations, real-time pricing and...",
+      "category": "life-career",
+      "homepage": "https://github.com/AmadeusITGroup/amadeus-travel-toolkit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/AmadeusITGroup/amadeus-travel-toolkit.git",
+        "path": "plugins/amadeus-travel-builder"
+      }
+    },
+    {
+      "name": "android-emulator-qa-plugin",
+      "description": "Android emulator QA tools for launching apps, inspecting UI, capturing screenshots, and collecting logs in Claude Code",
+      "category": "mobile-game",
+      "homepage": "https://github.com/ceabarr/claude-android-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ceabarr/claude-android-plugin.git"
+      }
+    },
+    {
+      "name": "anidoodle",
+      "description": "Code-drawn stills, drawing timelapses, films, explainers and interactive web animations in 31 styles, with scores composed in code.",
+      "category": "media",
+      "homepage": "https://github.com/alexgreensh/anidoodle",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alexgreensh/anidoodle.git",
+        "path": "plugins/anidoodle"
+      }
+    },
+    {
+      "name": "animatedwebs",
+      "description": "Build cinematic, animated websites from Claude Code: 1,600+ AnimatedWebs templates with live demos, cinematic video backgrounds, live WebGL gradients, animated UI components, design systems and...",
+      "category": "design",
+      "homepage": "https://github.com/iboss21/animatedwebs-claude",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/iboss21/animatedwebs-claude.git",
+        "path": "plugins/animatedwebs"
+      }
+    },
+    {
+      "name": "animation-studio",
+      "description": "Make hand-drawn animated short films where every frame is drawn in code and the soundtrack is synthesized in code, perfectly synced from one shared score. Outputs a finished 1080p MP4: 16:9, or...",
+      "category": "media",
+      "homepage": "https://github.com/i-afaqrashid/claude-animation-studio",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/i-afaqrashid/claude-animation-studio.git"
+      }
+    },
+    {
+      "name": "anti-ai-writing",
+      "description": "Edits any piece of writing to remove AI tells. Strips banned words, banned phrases, and banned structures (em dashes, the default rule of three, bullet lists with bold titles, formulaic...",
+      "category": "writing",
+      "homepage": "https://github.com/avectats7/anti-ai-writing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/avectats7/anti-ai-writing.git"
+      }
+    },
+    {
+      "name": "apify",
+      "description": "Run ready-made Actors from Apify, the largest marketplace of tools for AI, or build and publish your own.",
+      "category": "data-ops",
+      "homepage": "https://github.com/apify/apify-claude-code-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/apify/apify-claude-code-plugin.git"
+      }
+    },
+    {
+      "name": "apollo-skills",
+      "description": "Agent skills for AI coding agents working with Apollo GraphQL tools and technologies",
+      "category": "data-ops",
+      "homepage": "https://github.com/apollographql/skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/apollographql/skills.git"
+      }
+    },
+    {
+      "name": "apollo",
+      "description": "Prospect, enrich leads, load outreach sequences, and query sales analytics with Apollo.io — one-click MCP server integration for Claude Code and Cowork.",
+      "category": "business",
+      "homepage": "https://github.com/apolloio/apollo-mcp-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/apolloio/apollo-mcp-plugin.git"
+      }
+    },
+    {
+      "name": "apple-design-by-lifefarmer",
+      "description": "Reviews and improves iOS, macOS, and cross-platform UI/UX against Apple's Human Interface Guidelines.",
+      "category": "design",
+      "homepage": "https://github.com/dickwu/apple-design-skill",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/dickwu/apple-design-skill.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "appwrite",
+      "description": "Appwrite tools for Claude Code, including SDK skills, the hosted Appwrite MCP server, and deployment commands.",
+      "category": "data-ops",
+      "homepage": "https://github.com/appwrite/claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/appwrite/claude-plugin.git"
+      }
+    },
+    {
+      "name": "asset-generator",
+      "description": "On-brand images and visual assets in Claude Code and Codex with Blueprint Studio Asset Generator, from Blueprint Studio, a design and development studio. Studio clients get their official logos,...",
+      "category": "media",
+      "homepage": "https://github.com/Blueprint-Studio-AI/claude-code-asset-generator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Blueprint-Studio-AI/claude-code-asset-generator.git"
+      }
+    },
+    {
+      "name": "astro-jyotish",
+      "description": "Vedic astrology (Jyotish) in Claude: your birth chart, D-1 and D-9 chart images, natal reading, a complete natal PDF report, transit forecasts, Prashna, Panchanga, Sade Sati, a free lunar calendar...",
+      "category": "life-career",
+      "homepage": "https://github.com/KotoWolod/astro-jyotish-claude",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/KotoWolod/astro-jyotish-claude.git"
+      }
+    },
+    {
+      "name": "atria",
+      "description": "Research ads and brands, analyze ad performance, and create image and video ads in Atria. Edit creative, manage video projects, and review progress with Raya. Generation uses workspace credits.",
+      "category": "marketing",
+      "homepage": "https://github.com/JoinScenius/atria-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/JoinScenius/atria-plugins.git",
+        "path": "plugins/atria"
+      }
+    },
+    {
+      "name": "audit-suite",
+      "description": "16 skills: 10 expert audit lenses + full-audit orchestrator + 5 bundled reference skills. Review plans and code through the eyes of Design, UX, Frontend, Backend, Structural, Repo, Production, DX,...",
+      "category": "coding",
+      "homepage": "https://github.com/Recusive/Orbit-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Recusive/Orbit-plugin.git"
+      }
+    },
+    {
+      "name": "authority-astrology",
+      "description": "Explore birth charts, transits and relationship charts in Claude with Swiss Ephemeris calculations. Preserve birth-time certainty and use your saved profiles with permission.",
+      "category": "life-career",
+      "homepage": "https://github.com/timalex85/authority-astrology-claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/timalex85/authority-astrology-claude-plugin.git"
+      }
+    },
+    {
+      "name": "b2b-personal-branding",
+      "description": "Write your professional bios, speaker bio, positioning statement, LinkedIn headline and About, brand narrative, content pillars and a personal branding post series from your own facts; audit...",
+      "category": "writing",
+      "homepage": "https://github.com/shashwatgtm/b2b-personal-branding",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shashwatgtm/b2b-personal-branding.git",
+        "path": "plugins/b2b-personal-branding"
+      }
+    },
+    {
+      "name": "backend-design",
+      "description": "Teaches Claude the reflexes of a senior backend engineer. Workflows, disciplines, and opinionated defaults for data modeling, migrations, queries, idempotency, error handling, observability,...",
+      "category": "coding",
+      "homepage": "https://github.com/sheitabrk/backend-design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sheitabrk/backend-design.git"
+      }
+    },
+    {
+      "name": "background-remover",
+      "description": "Background remover: cut the subject out of a photo or image from your MegaScenes library and get it on a transparent PNG, for product shots, stickers, profile pictures and designs.",
+      "category": "media",
+      "homepage": "https://github.com/megascenes-app/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/megascenes-app/claude-plugins.git",
+        "path": "background-remover"
+      }
+    },
+    {
+      "name": "beads-superpowers",
+      "description": "Superpowers skills + Beads issue tracking for Claude Code, Codex, OpenCode, and 7 more AI coding agents. Composable skills + persistent task memory.",
+      "category": "coding",
+      "homepage": "https://github.com/DollarDill/beads-superpowers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DollarDill/beads-superpowers.git"
+      }
+    },
+    {
+      "name": "better-stack",
+      "description": "Cloud hosting, observability, error tracking, real user monitoring, incident management, AI SRE and an MCP server.",
+      "category": "data-ops",
+      "homepage": "https://github.com/BetterStackHQ/claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/BetterStackHQ/claude-plugin.git"
+      }
+    },
+    {
+      "name": "brand-md",
+      "description": "Generate BRAND.md files, the open standard for brand identity. Research your market, interview the founder, and produce a brand's strategy, voice, visual primitives, and governance, then hand off...",
+      "category": "marketing",
+      "homepage": "https://github.com/caiopizzol/brand.md",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/caiopizzol/brand.md.git"
+      }
+    },
+    {
+      "name": "brand-studio",
+      "description": "Brand strategy, briefs, identity systems, and brand reviews for your current brand or a named brand, independent of image prompting.",
+      "category": "marketing",
+      "homepage": "https://github.com/Israelmusondaayliffe/plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Israelmusondaayliffe/plugins.git",
+        "path": "plugins/brand-studio"
+      }
+    },
+    {
+      "name": "brand-voice",
+      "description": "Brand Voice transforms scattered brand materials into enforceable AI guardrails — automatically. It searches across Notion, Google Drive, Confluence, Gong, Slack, and meeting transcripts to...",
+      "category": "marketing",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "partner-built/brand-voice"
+      }
+    },
+    {
+      "name": "buildkite",
+      "description": "Official Buildkite skills for Claude Code, Cursor, and other AI coding agents — pipelines, migration, preflight, agent runtime, CLI, and API",
+      "category": "data-ops",
+      "homepage": "https://github.com/buildkite/skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/buildkite/skills.git"
+      }
+    },
+    {
+      "name": "career-brain",
+      "description": "An AI career coach that remembers your real career history and never invents facts. Helps with positioning, resume, LinkedIn, and interview prep — built only from verified, defensible facts.",
+      "category": "life-career",
+      "homepage": "https://github.com/juliengeff/career-brain",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/juliengeff/career-brain.git"
+      }
+    },
+    {
+      "name": "career-coaching",
+      "description": "CareerVillage career coaching for Claude — bundles the coach-mcp server (structured coaching playbooks + scoped career data sources) with the career-coaching skill for grounded, source-cited...",
+      "category": "life-career",
+      "homepage": "https://github.com/CareerVillage/coach-plugin-claude",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/CareerVillage/coach-plugin-claude.git"
+      }
+    },
+    {
+      "name": "chrome-extension-builder",
+      "description": "Plan, build, test, and improve Chrome Manifest V3 extensions with specialist skills, scoped project context, evidence reports, and an optional local Studio.",
+      "category": "coding",
+      "homepage": "https://github.com/khadinakbarlabs/chrome-extension-builder-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/khadinakbarlabs/chrome-extension-builder-plugin.git"
+      }
+    },
+    {
+      "name": "context-auto-handoff",
+      "description": "Automatically saves session context and generates handoff manifests before Claude compacts or stops.",
+      "category": "agent-tools",
+      "homepage": "https://github.com/Ethualo/context-auto-handoff",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Ethualo/context-auto-handoff.git"
+      }
+    },
+    {
+      "name": "financial-advisors",
+      "description": "Ready-to-run workflows for financial advisors in Claude Cowork, drawing live data from the tools their firm already uses through third-party connectors. The plugin holds no client data, and the...",
+      "category": "finance",
+      "homepage": "https://github.com/anthropics/claude-for-financial-advisors",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/anthropics/claude-for-financial-advisors.git"
+      }
+    },
+    {
+      "name": "msft-365-install",
+      "description": "Provision direct cloud access (Vertex AI, Bedrock, Azure AI Foundry, or LLM gateway) for the Claude Office add-in. Generates the customized add-in manifest, walks through Azure admin consent, and...",
+      "category": "data-ops",
+      "homepage": "https://github.com/anthropics/financial-services",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/financial-services.git",
+        "path": "claude-for-msft-365-install"
+      }
+    },
+    {
+      "name": "seo-and-geo-site-audit",
+      "description": "Audit websites for SEO, accessibility, GEO (Generative Engine Optimization), and AI search readiness. Produces a client-ready PDF report with a letter grade, scorecard, and prioritized fix...",
+      "category": "marketing",
+      "homepage": "https://github.com/rjspence3/claude-site-audit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rjspence3/claude-site-audit.git"
+      }
+    },
+    {
+      "name": "clickhouse-best-practices",
+      "description": "28 best practice rules for ClickHouse schema design, query optimization, and data ingestion — prioritized by impact",
+      "category": "data-ops",
+      "homepage": "https://github.com/ClickHouse/agent-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ClickHouse/agent-skills.git"
+      }
+    },
+    {
+      "name": "cloudflare",
+      "description": "Build, test, and deploy applications on Cloudflare with platform guidance Skills and the Cloudflare MCP server.",
+      "category": "data-ops",
+      "homepage": "https://github.com/cloudflare/skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cloudflare/skills.git"
+      }
+    },
+    {
+      "name": "cocounsel-legal",
+      "description": "CoCounsel Legal delivers comprehensive Westlaw Deep Research reports with inline, linked citations to Westlaw and Practical Law sources.",
+      "category": "legal",
+      "homepage": "https://github.com/anthropics/claude-for-legal",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-for-legal.git",
+        "path": "external_plugins/cocounsel-legal"
+      }
+    },
+    {
+      "name": "code-graph",
+      "description": "Builds a hybrid code graph for understanding a complex subsystem - AST extracts structure automatically, you read the code and curate meaning, and it renders as a self-contained HTML viewer.",
+      "category": "coding",
+      "homepage": "https://github.com/jsnavarroc/code-graph",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jsnavarroc/code-graph.git"
+      }
+    },
+    {
+      "name": "code-review-16urls",
+      "description": "AI-powered code review skill for Claude Code. Auto-detects git diff and produces a structured Markdown report with severity-tagged findings and fix snippets.",
+      "category": "coding",
+      "homepage": "https://github.com/16urls/code-review-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/16urls/code-review-plugin.git"
+      }
+    },
+    {
+      "name": "codesign",
+      "description": "CoDesign gives AI agents like Claude Code, Codex and PI a real design engine for genuine, editable designs, not flat images. Bring in what you have: InDesign, Photoshop, PowerPoint and PDF files...",
+      "category": "media",
+      "homepage": "https://github.com/imgly/codesign",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/imgly/codesign.git",
+        "path": "plugins/codesign"
+      }
+    },
+    {
+      "name": "coding-agent-skills",
+      "description": "Skills for coding agents: software craft (clean architecture, DDD, design patterns, pragmatic engineering) and an agentic dev workflow (ticket fetching, planning, task generation, TDD...",
+      "category": "coding",
+      "homepage": "https://github.com/mhihasan/agentic-sdlc",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mhihasan/agentic-sdlc.git"
+      }
+    },
+    {
+      "name": "cofounders",
+      "description": "Your AI co-founder suite — ROI calculator, market intel, GTM playbook, pitch prep, investor agent, and social marketing for founders and solopreneurs.",
+      "category": "business",
+      "homepage": "https://github.com/asaferdman23/founder-toolkit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/asaferdman23/founder-toolkit.git"
+      }
+    },
+    {
+      "name": "concise-intuitive-answers",
+      "description": "Concise, filler-free answers with intuition per step, answer format chosen by question type, and a brief mode.",
+      "category": "writing",
+      "homepage": "https://github.com/yavuzenharyazici-maker/concise-intuitive-answers-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/yavuzenharyazici-maker/concise-intuitive-answers-skill.git"
+      }
+    },
+    {
+      "name": "configurable-council",
+      "description": "Convenes a council of AI advisors you configure, from a bundled preset or a lineup you design, to pressure-test a question or decision: each advisor takes a distinct view, they critique one...",
+      "category": "business",
+      "homepage": "https://github.com/shinytoyrobots/configurable-council",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/shinytoyrobots/configurable-council.git"
+      }
+    },
+    {
+      "name": "copy-that-sells",
+      "description": "Copywriting skill for Claude. Write print ads, OOH/billboards, headlines, taglines, long-copy ads, landing pages, emails, social, product descriptions, manifestos. Combines D&AD Copy Book craft...",
+      "category": "writing",
+      "homepage": "https://github.com/avectats7/copy-that-sells",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/avectats7/copy-that-sells.git"
+      }
+    },
+    {
+      "name": "copyedit-proof-kit",
+      "description": "Editing tools for prose you already have, from help articles and notices to reports and policies. A final proof that fixes only real slips, checks dates against weekdays, stated counts against...",
+      "category": "writing",
+      "homepage": "https://github.com/grayskripko/marketing-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/grayskripko/marketing-skills.git",
+        "path": "plugins/copy-editing",
+        "sha": "75fa0eb7fbde41c8ce3d38a1e3eaa5dd8b3716b3"
+      }
+    },
+    {
+      "name": "copywriting-editor-kit",
+      "description": "Conversion copywriting for your own small-business or SaaS website: edit, diagnose and rewrite SaaS landing page copy, a sales page, homepage headline, pricing or about page. Edited text first...",
+      "category": "writing",
+      "homepage": "https://github.com/grayskripko/marketing-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/grayskripko/marketing-skills.git",
+        "path": "plugins/copywriting-kit"
+      }
+    },
+    {
+      "name": "corporate-legal",
+      "description": "Runs M&A diligence at scale with cited tabular review, builds disclosure schedules and closing checklists, drafts board consents and minutes in house format, and tracks entity compliance deadlines...",
+      "category": "legal",
+      "homepage": "https://github.com/anthropics/claude-for-legal",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-for-legal.git",
+        "path": "corporate-legal"
+      }
+    },
+    {
+      "name": "creative-claw",
+      "description": "Turn product photos into video ads and ad variations for TikTok, Instagram Reels and YouTube Shorts. AI image and video generation with Nano Banana, Seedance and Gemini Omni, voiceover and text to...",
+      "category": "media",
+      "homepage": "https://github.com/CreativeClawCo/creative-claw-marketplace",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/CreativeClawCo/creative-claw-marketplace.git",
+        "path": "plugins/creative-claw"
+      }
+    },
+    {
+      "name": "cro-audit-and-test-kit",
+      "description": "Conversion rate optimization (CRO) for your own pages, forms, checkouts and A/B tests. Checks a page's layout, offer facts, trust signals, friction, speed field data and goal tracking, and a form,...",
+      "category": "marketing",
+      "homepage": "https://github.com/grayskripko/marketing-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/grayskripko/marketing-skills.git",
+        "path": "plugins/cro",
+        "sha": "d87faa217a7637a15a7e346af773f5bf079670a1"
+      }
+    },
+    {
+      "name": "customer-support",
+      "description": "Triage tickets, draft responses, escalate issues, and build your knowledge base. Research customer context and turn resolved issues into self-service content.",
+      "category": "business",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "customer-support"
+      }
+    },
+    {
+      "name": "cutpro",
+      "description": "Turn long videos and live streams into short clips with AI, then render them and post to TikTok, Instagram and YouTube. Also transcribes audio and video.",
+      "category": "media",
+      "homepage": "https://github.com/getcutpro/mcp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/getcutpro/mcp.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "cwc-makers",
+      "description": "Seamless onboarding for the Code-with-Claude Makers Cardputer: one /maker-setup command clones the build-with-claude repo, flashes UIFlow firmware, and installs the Claude Buddy app bundle onto a...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/cwc-makers"
+      }
+    },
+    {
+      "name": "dart-and-flutter",
+      "description": "Official Claude plugin for Dart and Flutter that installs Flutter/Dart Skills and Dart MCP server for building natively compiled, visually stunning applications for mobile, web, desktop, and...",
+      "category": "mobile-game",
+      "homepage": "https://github.com/flutter/agent-plugins",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/flutter/agent-plugins.git"
+      }
+    },
+    {
+      "name": "dashboard-design",
+      "description": "Design and build dashboards and admin panels people can actually read: a clear layout and navigation, the few numbers that matter on top, charts and tables that fit the data, filters, and loading,...",
+      "category": "design",
+      "homepage": "https://github.com/uxkin/agent",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/uxkin/agent.git",
+        "path": "plugins/dashboard-design",
+        "sha": "41374309a8f57306c47b940e8949cc0ee6a270a3"
+      }
+    },
+    {
+      "name": "decision-council",
+      "description": "Assemble AI advisors to debate decisions, cross-examine reasoning, and produce scored recommendations. Handles directional (should we?), comparative (A vs B?), and binary (go/no-go) decisions with...",
+      "category": "business",
+      "homepage": "https://github.com/fusion-software-ltd/decision-council",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/fusion-software-ltd/decision-council.git"
+      }
+    },
+    {
+      "name": "deep-review",
+      "description": "Rigorous expert review workflow for papers and technical artifacts",
+      "category": "learning-research",
+      "homepage": "https://github.com/dipakkrishnan/deep-review-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/dipakkrishnan/deep-review-skill.git"
+      }
+    },
+    {
+      "name": "deepeval",
+      "description": "Skills for adding DeepEval evaluations, tracing, datasets, Confident AI reports, and iterative improvement loops to AI applications.",
+      "category": "data-ops",
+      "homepage": "https://github.com/confident-ai/deepeval",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/confident-ai/deepeval.git"
+      }
+    },
+    {
+      "name": "deepl",
+      "description": "Translate, rephrase, and correct text with DeepL",
+      "category": "writing",
+      "homepage": "https://github.com/DeepL/claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DeepL/claude-plugin.git"
+      }
+    },
+    {
+      "name": "design-council",
+      "description": "Channels five master designers — Jony Ive, Dieter Rams, Zaha Hadid, Bjarke Ingels, and Don Norman — as a consultative panel for any design work.",
+      "category": "design",
+      "homepage": "https://github.com/seevali/claude-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/seevali/claude-skills.git",
+        "path": "design-council"
+      }
+    },
+    {
+      "name": "design-skills",
+      "description": "Ten UX and design skills that give coding agents deep knowledge of established design frameworks: research, critique, accessibility, journey mapping, design systems, strategy, interaction design,...",
+      "category": "design",
+      "homepage": "https://github.com/cuellarfr/design-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cuellarfr/design-skills.git"
+      }
+    },
+    {
+      "name": "design-superpowers",
+      "description": "Six Claude Code commands that make AI work like a design team: direction, design systems, product design, review, governance. Maturity-aware (L0 greenfield to L3 enterprise), Figma-optional via...",
+      "category": "design",
+      "homepage": "https://github.com/LSDimi/design-superpowers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/LSDimi/design-superpowers.git"
+      }
+    },
+    {
+      "name": "design",
+      "description": "Accelerate design workflows — critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff. From exploration to pixel-perfect specs.",
+      "category": "design",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "design"
+      }
+    },
+    {
+      "name": "designs-drift",
+      "description": "Lock your design system, prevent drift. 121 brands. Enforces constraints on every UI write via PostToolUse hooks. Powered by ihlamury/design-skills + VoltAgent/awesome-design-md.",
+      "category": "design",
+      "homepage": "https://github.com/ihlamury/design-drift",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ihlamury/design-drift.git"
+      }
+    },
+    {
+      "name": "develop21-jobs",
+      "description": "Your career intelligence agent. Job search & job tracker for Indeed, LinkedIn & company job boards. Your resume, questionnaires & chat build a profile for honest fit reviews & ATS-ready applications.",
+      "category": "life-career",
+      "homepage": "https://github.com/develop21-ai/claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/develop21-ai/claude-plugin.git"
+      }
+    },
+    {
+      "name": "diagrams",
+      "description": "Generate professional diagrams from natural language descriptions using Kroki.io. Supports 20+ diagram types including PlantUML, Mermaid, GraphViz, D2, C4, ERD, and more. Automatically selects the...",
+      "category": "documents",
+      "homepage": "https://github.com/tirandagan/claude-diagram-generator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tirandagan/claude-diagram-generator.git"
+      }
+    },
+    {
+      "name": "docker-skills",
+      "description": "Docker-authored knowledge skills for AI coding agents across Dockerfiles, Compose, Docker Agent, Docker Sandboxes, and safe Docker workflows.",
+      "category": "data-ops",
+      "homepage": "https://github.com/docker/skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/docker/skills.git"
+      }
+    },
+    {
+      "name": "e-commerce-design",
+      "description": "Design or redesign an online store that looks like a real brand and reflects your taste, not a template. Covers the ecommerce homepage, category pages, product pages, cart and checkout, designed...",
+      "category": "design",
+      "homepage": "https://github.com/betterdesignsai/betterdesigns",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/betterdesignsai/betterdesigns.git",
+        "path": "plugins/ecommerce-design"
+      }
+    },
+    {
+      "name": "ecommerce-skills",
+      "description": "Evidence-based skills for pricing, promotions, and conversion in online stores. Rules cite the peer-reviewed studies behind them by DOI, with uncited practitioner tips marked as such.",
+      "category": "marketing",
+      "homepage": "https://github.com/checkout-page/ecommerce-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/checkout-page/ecommerce-skills.git"
+      }
+    },
+    {
+      "name": "employment-legal",
+      "description": "Reviews hires and terminations for jurisdiction-specific risk flags, classifies workers against the controlling state test, tracks leave deadlines before they're missed, runs internal...",
+      "category": "legal",
+      "homepage": "https://github.com/anthropics/claude-for-legal",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-for-legal.git",
+        "path": "employment-legal"
+      }
+    },
+    {
+      "name": "engineering",
+      "description": "Streamline engineering workflows — standups, code review, architecture decisions, incident response, and technical documentation. Works with your existing tools or standalone.",
+      "category": "coding",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "engineering"
+      }
+    },
+    {
+      "name": "enterprise-search",
+      "description": "Search across all of your company's tools in one place. Find anything across email, chat, documents, and wikis without switching between apps.",
+      "category": "business",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "enterprise-search"
+      }
+    },
+    {
+      "name": "equity-research",
+      "description": "Equity research tools: earnings analysis, initiating coverage reports, and research workflows",
+      "category": "finance",
+      "homepage": "https://github.com/anthropics/financial-services",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/financial-services.git",
+        "path": "plugins/vertical-plugins/equity-research"
+      }
+    },
+    {
+      "name": "explanatory-output-style",
+      "description": "Adds educational insights about implementation choices and codebase patterns (mimics the deprecated Explanatory output style)",
+      "category": "learning-research",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/explanatory-output-style"
+      }
+    },
+    {
+      "name": "ffmpeg-llm",
+      "description": "Helps Claude Code generate accurate, efficient FFmpeg commands from natural-language descriptions.",
+      "category": "media",
+      "homepage": "https://github.com/rendi-api/ffmpeg-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rendi-api/ffmpeg-plugin.git"
+      }
+    },
+    {
+      "name": "figma-to-code-design-to-react-vue-and-html",
+      "description": "Turn Figma frames into React, Vue or HTML components that reuse your design tokens and existing components, responsive and accessible. Uses Figma's official MCP server.",
+      "category": "design",
+      "homepage": "https://github.com/petrovicistefan/claude-code-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/petrovicistefan/claude-code-plugins.git",
+        "path": "figma-to-code"
+      }
+    },
+    {
+      "name": "figma",
+      "description": "Plugin that includes the Figma MCP server and Skills for common workflows",
+      "category": "design",
+      "homepage": "https://github.com/figma/mcp-server-guide",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/figma/mcp-server-guide.git"
+      }
+    },
+    {
+      "name": "finance-tutor",
+      "description": "Finance Q&A learning FOR EDUCATIONAL PURPOSES ONLY, not financial advice.",
+      "category": "finance",
+      "homepage": "https://github.com/mechamis/mechami-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/mechamis/mechami-plugins.git",
+        "path": "plugins/finance-tutor"
+      }
+    },
+    {
+      "name": "finance",
+      "description": "Streamline finance and accounting workflows, from journal entries and reconciliation to financial statements and variance analysis. Speed up audit prep, month-end close, and keeping your books clean.",
+      "category": "finance",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "finance"
+      }
+    },
+    {
+      "name": "firebase",
+      "description": "Google Firebase MCP integration. Manage Firestore databases, authentication, cloud functions, hosting, and storage. Build and manage your Firebase backend directly from your development workflow.",
+      "category": "data-ops",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "external_plugins/firebase"
+      }
+    },
+    {
+      "name": "fix-cv-find-job-skill",
+      "description": "Fixes your CV and finds you a job. Audits and rewrites your resume for ATS, searches openings across the job boards you use, applies for you, aligns your LinkedIn, and triages your inbox for...",
+      "category": "life-career",
+      "homepage": "https://github.com/atarico/fix-cv-find-job-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/atarico/fix-cv-find-job-skill.git"
+      }
+    },
+    {
+      "name": "form-creator",
+      "description": "Create Jotform forms and graded quizzes from a description or a file. Find an existing form, preview it, edit fields or notifications, and get a share link or embed code. Review responses, compare...",
+      "category": "documents",
+      "homepage": "https://github.com/jotform/mcp-server",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/jotform/mcp-server.git",
+        "path": "integrations/claude/form-creator"
+      }
+    },
+    {
+      "name": "founder",
+      "description": "14 skills for startup founders: idea validation, competitor research, pricing, MVP scope, go-to-market, pitch decks, and fundraising. Outputs are saved to founder/ so each skill builds on the...",
+      "category": "business",
+      "homepage": "https://github.com/emotixco/claude-skills-founder",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/emotixco/claude-skills-founder.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "description": "Rules and checks for building web UI that is fast, stable, accessible and cross-browser: dumb design-system components, CSS-first motion, observers over scroll and resize handlers, container...",
+      "category": "design",
+      "homepage": "https://github.com/0xka13b/frontend-ui-engineering",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/0xka13b/frontend-ui-engineering.git",
+        "path": "plugins/frontend-ui-engineering"
+      }
+    },
+    {
+      "name": "game-trend-skills",
+      "description": "Live mobile game trend scans, idea brainstorming and evaluation, KPI tracking, agent build briefs and zero-budget launch plans for solo game devs.",
+      "category": "mobile-game",
+      "homepage": "https://github.com/malicaki/game-trend-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/malicaki/game-trend-skills.git"
+      }
+    },
+    {
+      "name": "gamegene",
+      "description": "Find design ideas across genres, compare how other games solved a problem, and plan a playtest. Includes GameGene’s MCP server and Game Design Consult skill.",
+      "category": "mobile-game",
+      "homepage": "https://github.com/gamegene-app/gamegene-mcp",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/gamegene-app/gamegene-mcp.git"
+      }
+    },
+    {
+      "name": "geoai-skills",
+      "description": "18 Agent Skills covering the full geospatial data science lifecycle: data engineering, remote sensing, Earth Engine, deep learning, spatial statistics, geostatistics, terrain, networks, LiDAR,...",
+      "category": "learning-research",
+      "homepage": "https://github.com/muend/geoai-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/muend/geoai-skills.git"
+      }
+    },
+    {
+      "name": "go-deeper",
+      "description": "Rewrites a task to be more ambitious before doing it: what a top professional would do, the rawest material they'd start from, the methods they'd use and an outside judge, plus altitude (the...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/Traction-AI-Labs/skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Traction-AI-Labs/skills.git",
+        "path": "plugins/go-deeper"
+      }
+    },
+    {
+      "name": "go-to-market-planner",
+      "description": "Build a defensible go-to-market plan — positioning, demand engines and a 90-day roadmap — through five gated decisions, with open questions instead of invented data.",
+      "category": "business",
+      "homepage": "https://github.com/RevOps-Studio/claude-cowork-gtm-planner-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/RevOps-Studio/claude-cowork-gtm-planner-plugin.git"
+      }
+    },
+    {
+      "name": "godot-optimization",
+      "description": "Godot performance optimization: find out why a Godot 4 game is slow and make it faster without changing how it looks or plays. Low FPS, stutter, draw calls, slow GDScript, shaders, 2D lights,...",
+      "category": "mobile-game",
+      "homepage": "https://github.com/dmytriyvihrov-stack/godot-optimization",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/dmytriyvihrov-stack/godot-optimization.git",
+        "path": "plugins/godot-optimization"
+      }
+    },
+    {
+      "name": "google-multi-account",
+      "description": "Access Gmail, Google Calendar, and Google Drive across multiple Google accounts from Claude. Search, send, draft, and manage emails with attachments; manage calendar events; upload, download,...",
+      "category": "business",
+      "homepage": "https://github.com/stevegustafson32/google-multi-account",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stevegustafson32/google-multi-account.git"
+      }
+    },
+    {
+      "name": "google-search-console-by-markifact",
+      "description": "Track rankings, clicks and indexing in Claude. Markifact's Google Search Console MCP pulls queries, pages, clicks and positions, including AI Overviews and AI Mode results, inspects URLs for...",
+      "category": "marketing",
+      "homepage": "https://github.com/markifact/markifact-mcp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/markifact/markifact-mcp.git",
+        "path": "plugins/claude/google-search-console"
+      }
+    },
+    {
+      "name": "grafana-cloud-mcp",
+      "description": "For Grafana Cloud: a hosted MCP server with OAuth sign-in for dashboards, metrics, logs, traces, alerts, and incidents. Nothing to install.",
+      "category": "data-ops",
+      "homepage": "https://github.com/grafana/ai-marketplace",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/grafana/ai-marketplace.git",
+        "path": "plugins/grafana-cloud-mcp"
+      }
+    },
+    {
+      "name": "graphify",
+      "description": "Search indexed code, trace dependencies, assess change impact, and retrieve repository memory through Graphify's authenticated MCP server.",
+      "category": "agent-tools",
+      "homepage": "https://github.com/Graphify-Labs/graphify-claude-plugin",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Graphify-Labs/graphify-claude-plugin.git",
+        "path": "plugins/graphify"
+      }
+    },
+    {
+      "name": "headroom-large-file-and-log-reader",
+      "description": "Work with huge logs, long docs, big JSON and CSV files without filling the context: outline first, read only what matters, keep a digest with line references.",
+      "category": "agent-tools",
+      "homepage": "https://github.com/petrovicistefan/claude-code-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/petrovicistefan/claude-code-plugins.git",
+        "path": "headroom"
+      }
+    },
+    {
+      "name": "honeycomb",
+      "description": "Skills, agents, and workflows for Honeycomb observability — query patterns, production investigations, SLOs, OpenTelemetry instrumentation, and Beeline migration. Designed to complement the...",
+      "category": "data-ops",
+      "homepage": "https://github.com/honeycombio/agent-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/honeycombio/agent-skills.git",
+        "path": "honeycomb"
+      }
+    },
+    {
+      "name": "hookify",
+      "description": "Easily create hooks to prevent unwanted behaviors by analyzing conversation patterns",
+      "category": "agent-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/hookify"
+      }
+    },
+    {
+      "name": "hormozi-offer-audit",
+      "description": "Audit and improve a sales offer (landing page, pricing tier, or lead magnet) using Alex Hormozi's frameworks from $100M Offers and $100M Leads. Returns a scored audit with prioritized fixes....",
+      "category": "marketing",
+      "homepage": "https://github.com/johnericforte/claude-skill-hormozi-offer-audit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/johnericforte/claude-skill-hormozi-offer-audit.git"
+      }
+    },
+    {
+      "name": "htmldeck",
+      "description": "Single-file HTML presentations that don't look generated. One .html that renders offline with zero external references: real diagrams, progressive disclosure, considered typography. Asks two...",
+      "category": "documents",
+      "homepage": "https://github.com/uchimata2/htmldeck",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/uchimata2/htmldeck.git"
+      }
+    },
+    {
+      "name": "humanize-writing",
+      "description": "Rewrites a draft so it reads like a person wrote it for its reader, adding nothing the draft did not say: removes the templates current models write in, says each point in the writer's own voice,...",
+      "category": "writing",
+      "homepage": "https://github.com/Traction-AI-Labs/skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Traction-AI-Labs/skills.git",
+        "path": "plugins/humanize-writing"
+      }
+    },
+    {
+      "name": "hunter",
+      "description": "Find and verify professional email addresses, search contacts by domain, enrich company and person data, organize leads and lists, run outreach sequences, and push to your CRM -- directly in Claude.",
+      "category": "business",
+      "homepage": "https://github.com/hunter-io/claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hunter-io/claude-plugin.git"
+      }
+    },
+    {
+      "name": "icon-creator",
+      "description": "Turn a plain-language app description, or your own image file, into a finished cross-platform icon set: reviewed at real sizes through headless-browser renders, exported as Windows .ico, macOS...",
+      "category": "design",
+      "homepage": "https://github.com/ultrathinker/icon-creator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ultrathinker/icon-creator.git"
+      }
+    },
+    {
+      "name": "icons8",
+      "description": "Icons8 icons and Ouch! illustrations for coding agents, plus a design pass over what the agent built with them. Locks a project to one icon pack and one illustration style, rejects wrong metaphors...",
+      "category": "design",
+      "homepage": "https://github.com/icons8/agent-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/icons8/agent-skills.git"
+      }
+    },
+    {
+      "name": "idmp-plugin",
+      "description": "TDengine IDMP plugin with packaged skills for discovery, schema inspection, and safe operational workflows.",
+      "category": "data-ops",
+      "homepage": "https://github.com/taosdata/agent-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/taosdata/agent-skills.git",
+        "path": "plugins/idmp-plugin"
+      }
+    },
+    {
+      "name": "image-deep-research",
+      "description": "Image deep research for Claude Code and Codex: find reference images on open, licensed collections (Openverse, Wikimedia Commons, Art Institute of Chicago, the Met) with every URL verified and...",
+      "category": "media",
+      "homepage": "https://github.com/ridelink0/image-deep-research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ridelink0/image-deep-research.git"
+      }
+    },
+    {
+      "name": "image-enhancer",
+      "description": "Image enhancer: sharpen and restore a blurry, noisy or old photo from your MegaScenes library, with cleaner detail, less grain and restored faces, at a higher resolution.",
+      "category": "media",
+      "homepage": "https://github.com/megascenes-app/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/megascenes-app/claude-plugins.git",
+        "path": "image-enhancer"
+      }
+    },
+    {
+      "name": "image-upscaler",
+      "description": "Image upscaler: enlarge, enhance and sharpen an image from your MegaScenes library to 2x or 4x for print, wallpapers and 4K screens. The larger file is generated in seconds.",
+      "category": "media",
+      "homepage": "https://github.com/megascenes-app/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/megascenes-app/claude-plugins.git",
+        "path": "image-upscaler"
+      }
+    },
+    {
+      "name": "interior-design-ai",
+      "description": "Room plan studio: turn a room brief into a finished top-down furniture plan with a style palette, saved in your MegaScenes library. Room plans composed without a generative media model.",
+      "category": "media",
+      "homepage": "https://github.com/megascenes-app/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/megascenes-app/claude-plugins.git",
+        "path": "interior-design-ai-megascenes",
+        "sha": "807998952bca8142c753d801a39016b659f05d9a"
+      }
+    },
+    {
+      "name": "investment-banking",
+      "description": "Investment banking productivity tools: client and market insights, deck creation, financial analysis, and transaction management",
+      "category": "finance",
+      "homepage": "https://github.com/anthropics/financial-services",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/financial-services.git",
+        "path": "plugins/vertical-plugins/investment-banking"
+      }
+    },
+    {
+      "name": "it-reelsmaker",
+      "description": "Edit vertical short videos (Reels, Shorts, TikTok) from talking-head footage in Claude Code: cut pauses and retakes by audio, virtual camera and on-brand motion graphics in Remotion, designed...",
+      "category": "media",
+      "homepage": "https://github.com/itpartypattaya/reels-montage",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/itpartypattaya/reels-montage.git",
+        "path": "plugins/it-reelsmaker"
+      }
+    },
+    {
+      "name": "java-backend-skills",
+      "description": "Independent skills for idiomatic Java and Spring backend development.",
+      "category": "coding",
+      "homepage": "https://github.com/Dankosik/java-backend-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Dankosik/java-backend-skills.git"
+      }
+    },
+    {
+      "name": "kling-ai",
+      "description": "Turn ideas into images and videos with Kling AI in Claude. Create from text or reference images, apply motion control, reuse subjects from your Elements library, and track generation progress—all...",
+      "category": "media",
+      "homepage": "https://github.com/klingai-tech/claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/klingai-tech/claude-plugin.git"
+      }
+    },
+    {
+      "name": "knowledge-catalog",
+      "description": "Connect to Knowledge Catalog to discover, manage, monitor, and govern data and AI artifacts across your data platform",
+      "category": "data-ops",
+      "homepage": "https://github.com/GoogleCloudPlatform/knowledge-catalog-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/GoogleCloudPlatform/knowledge-catalog-plugin.git"
+      }
+    },
+    {
+      "name": "landing-page-design",
+      "description": "Plan, build and review landing pages that look like a real product, not a template: one clear visitor and action, a headline that says the result, real proof and screenshots, sections in the order...",
+      "category": "design",
+      "homepage": "https://github.com/uxkin/agent",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/uxkin/agent.git",
+        "path": "plugins/landing-page-design",
+        "sha": "da71b65b0050f731076748ece9a88a12f6c74797"
+      }
+    },
+    {
+      "name": "laravel-best-practices",
+      "description": "Laravel framework skill for writing, reviewing, and testing Laravel applications — controllers, FormRequests, Eloquent, service classes, Blade, Policies, naming conventions, and Inertia (React +...",
+      "category": "coding",
+      "homepage": "https://github.com/masterfermin02/laravel-agent-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/masterfermin02/laravel-agent-skill.git"
+      }
+    },
+    {
+      "name": "lark-feishu-integration",
+      "description": "Lark/Feishu integration for Claude Cowork — calendar, messages, docs, sheets, bitable, tasks, email, and minutes via the lark-cli tool.",
+      "category": "business",
+      "homepage": "https://github.com/seahyc/lark-cowork-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/seahyc/lark-cowork-plugin.git"
+      }
+    },
+    {
+      "name": "law-student",
+      "description": "Drills Socratically, briefs cases, builds outlines, runs bar prep sessions tuned to your jurisdiction, grades IRAC practice, and plans the study schedule — without ever writing it for you.",
+      "category": "legal",
+      "homepage": "https://github.com/anthropics/claude-for-legal",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-for-legal.git",
+        "path": "law-student"
+      }
+    },
+    {
+      "name": "lean-pm-skills",
+      "description": "Lean, AI-native product management skills for Claude Code — compress the mechanical PM work into hours and days so you focus on decisions, relationships, and problems worth solving.",
+      "category": "business",
+      "homepage": "https://github.com/mrthames/lean-pm-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mrthames/lean-pm-skills.git"
+      }
+    },
+    {
+      "name": "learning-framework",
+      "description": "Adult learning & knowledge management meta-router — 12 cognitive science-based frameworks (Zettelkasten, Second Brain/PARA, Evergreen Notes, Spaced Repetition, Active Recall, Feynman Technique,...",
+      "category": "learning-research",
+      "homepage": "https://github.com/ironyjk/learning-framework",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ironyjk/learning-framework.git"
+      }
+    },
+    {
+      "name": "legal-builder-hub",
+      "description": "Finds, evaluates, and installs community legal skills — with a security review gate before anything lands in your environment.",
+      "category": "legal",
+      "homepage": "https://github.com/anthropics/claude-for-legal",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-for-legal.git",
+        "path": "legal-builder-hub"
+      }
+    },
+    {
+      "name": "legal-clinic",
+      "description": "Sets up the clinic, onboards students, runs structured intake, tracks deadlines with malpractice-aware caution, and hands off cases at semester end — built within ABA Formal Op. 512.",
+      "category": "legal",
+      "homepage": "https://github.com/anthropics/claude-for-legal",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-for-legal.git",
+        "path": "legal-clinic"
+      }
+    },
+    {
+      "name": "legal",
+      "description": "Speed up contract review, NDA triage, and compliance workflows for in-house legal teams. Draft legal briefs, organize precedent research, and manage institutional knowledge.",
+      "category": "legal",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "legal"
+      }
+    },
+    {
+      "name": "letmewatch",
+      "description": "Give Claude eyes for video. Extracts key frames using scene detection and lets Claude analyze screen recordings, bug reports, tutorials, and any video content.",
+      "category": "media",
+      "homepage": "https://github.com/BinyaminEden/letmewatch",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/BinyaminEden/letmewatch.git"
+      }
+    },
+    {
+      "name": "linear",
+      "description": "Linear issue tracking integration. Create issues, manage projects, update statuses, search across workspaces, and streamline your software development workflow with Linear's modern issue tracker.",
+      "category": "business",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "external_plugins/linear"
+      }
+    },
+    {
+      "name": "linux-use",
+      "description": "Computer use for Claude Code on Linux. Claude sees the screen and drives the mouse, keyboard, apps, windows and clipboard on Wayland (wlroots, GNOME, KDE Plasma) and X11, or in a private headless...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/StivenKN/linux-use",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/StivenKN/linux-use.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "liquid-glass-skills",
+      "description": "Liquid Glass for Apple platforms: the material and its motion. Availability-pinned, SDK-verified rules for glassEffect, containers, morphing, toolbars, UIKit/AppKit glass, accessibility, Reduce...",
+      "category": "design",
+      "homepage": "https://github.com/YordiLorenzo/liquid-glass-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/YordiLorenzo/liquid-glass-skills.git"
+      }
+    },
+    {
+      "name": "liquid-glass",
+      "description": "Liquid Glass for SwiftUI on iOS 26 and iOS 27: an API reference verified against Apple's docs, system chrome (toolbars, tab bars, search, sheets) with the iOS 27 APIs and how to gate them, HIG...",
+      "category": "design",
+      "homepage": "https://github.com/heyparsadev/liquid-glass-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heyparsadev/liquid-glass-skill.git"
+      }
+    },
+    {
+      "name": "local-whisper",
+      "description": "Skill for the Local Whisper MCP server: tells Claude how to transcribe audio and video with Whisper on your computer, and how to connect the server when it isn't reachable",
+      "category": "media",
+      "homepage": "https://github.com/OrihuelaConde/local-whisper-mcp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/OrihuelaConde/local-whisper-mcp.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "logo-generator",
+      "description": "Brand mark studio: draw a vector symbol and wordmark from your brand name and palette, saved in your MegaScenes library. Brand marks drawn without a generative media model.",
+      "category": "media",
+      "homepage": "https://github.com/megascenes-app/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/megascenes-app/claude-plugins.git",
+        "path": "logo-generator-megascenes",
+        "sha": "bb063c678623016af51aadfdcd88c3d19cfceb38"
+      }
+    },
+    {
+      "name": "lucid",
+      "description": "Create diagrams, flowcharts, process maps, and whiteboards your team can edit in Lucidchart and Lucidspark",
+      "category": "documents",
+      "homepage": "https://github.com/lucidsoftware/lucid-mcp-server",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lucidsoftware/lucid-mcp-server.git",
+        "path": "claude"
+      }
+    },
+    {
+      "name": "management-consulting",
+      "description": "Structure ambiguous business problems, build financial cases and proposals, plan implementation, conduct due diligence, manage change, and produce executive-ready deliverables.",
+      "category": "business",
+      "homepage": "https://github.com/anotb/management-consulting-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/anotb/management-consulting-plugin.git"
+      }
+    },
+    {
+      "name": "market-researcher",
+      "description": "Sector or theme to industry overview, competitive landscape, peer comps, and ideas shortlist",
+      "category": "finance",
+      "homepage": "https://github.com/anthropics/financial-services",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/financial-services.git",
+        "path": "plugins/agent-plugins/market-researcher"
+      }
+    },
+    {
+      "name": "marketing-psychology-kit",
+      "description": "Evidence grades and consumer-protection rule checks for the psychology in your marketing. Grade a claim such as 'losses hurt twice as much' against the original studies and their replications....",
+      "category": "marketing",
+      "homepage": "https://github.com/grayskripko/marketing-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/grayskripko/marketing-skills.git",
+        "path": "plugins/marketing-psychology",
+        "sha": "887b162a57562ea72969e17d53a287af17960725"
+      }
+    },
+    {
+      "name": "marketing",
+      "description": "Create content, plan campaigns, and analyze performance across marketing channels. Maintain brand voice consistency, track competitors, and report on what's working.",
+      "category": "marketing",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "marketing"
+      }
+    },
+    {
+      "name": "matematic-humanizer",
+      "description": "Strips AI-writing patterns from English, Polish and Portuguese text: inflated wording, filler, the rule of three, chatbot artefacts, calques, and flat, uniform sentence rhythm. Three language...",
+      "category": "writing",
+      "homepage": "https://github.com/matematicsolutions/matematic-humanizer",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/matematicsolutions/matematic-humanizer.git"
+      }
+    },
+    {
+      "name": "math-olympiad",
+      "description": "Solve competition math (IMO, Putnam, USAMO) with adversarial verification that catches what self-verification misses. Fresh-context verifiers attack proofs with specific failure patterns....",
+      "category": "learning-research",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/math-olympiad"
+      }
+    },
+    {
+      "name": "mathbox",
+      "description": "Sustained mathematical research with auditable claims, dependencies and reproducible experiments",
+      "category": "learning-research",
+      "homepage": "https://github.com/nidrissi/mathbox",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nidrissi/mathbox.git"
+      }
+    },
+    {
+      "name": "mcp-server-dev",
+      "description": "Skills for designing and building MCP servers that work seamlessly with Claude — guides you through deployment models (remote HTTP, MCPB, local), tool design patterns, auth, and interactive MCP apps.",
+      "category": "agent-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/mcp-server-dev"
+      }
+    },
+    {
+      "name": "me-write-like-me",
+      "description": "Teaches your agent to write in your voice. /me init builds a style profile from your own writing; /me applies it to emails, Slack, PRs and posts.",
+      "category": "writing",
+      "homepage": "https://github.com/ddutchie/write-like-me",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ddutchie/write-like-me.git"
+      }
+    },
+    {
+      "name": "megapowers",
+      "description": "Find the cause of a bug, verify the last edit and turn notes into decisions. 22 passive skills, no hooks.",
+      "category": "coding",
+      "homepage": "https://github.com/lawzava/megapowers",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lawzava/megapowers.git",
+        "path": "plugins/megapowers",
+        "ref": "release"
+      }
+    },
+    {
+      "name": "meta-ads-audit-management-by-hypd-for-facebook-instagram-ads",
+      "description": "Audit and manage your Meta ad accounts on Facebook and Instagram in plain language: Meta Ads audits, weekly and monthly performance reports, performance drops, creative analysis and creative...",
+      "category": "marketing",
+      "homepage": "https://github.com/HYPD-AI/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/HYPD-AI/claude-plugins.git",
+        "path": "plugins/meta-ads"
+      }
+    },
+    {
+      "name": "mindmap-skills",
+      "description": "Generate an interactive Markmap mindmap from a file, a URL, pasted text, or a topic. Bilingual (English /mindmap + Chinese /mindmap-zh), with optional standalone-HTML rendering.",
+      "category": "documents",
+      "homepage": "https://github.com/galiacheng/mindmap-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/galiacheng/mindmap-skills.git"
+      }
+    },
+    {
+      "name": "minecraft-modding",
+      "description": "Port, write, or debug Minecraft mods across loader/version changes (Fabric/Forge/NeoForge); tuned for Minecraft 26.x+.",
+      "category": "mobile-game",
+      "homepage": "https://github.com/Wyatt-Redmond/Minecraft-Modding",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Wyatt-Redmond/Minecraft-Modding.git"
+      }
+    },
+    {
+      "name": "mobbin",
+      "description": "Give your AI agent 600,000+ real app screens, and the skills to use them. Includes the Mobbin MCP and a skill that redesigns your screen from patterns real apps ship, in your own design system,...",
+      "category": "design",
+      "homepage": "https://github.com/mobbin/skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mobbin/skills.git"
+      }
+    },
+    {
+      "name": "mobile-app-design-ios",
+      "description": "Design and build iPhone app screens and flows that feel native: onboarding, sign-up, paywalls, permissions, settings and more, checked against Apple's conventions and real iOS apps. Optional: the...",
+      "category": "mobile-game",
+      "homepage": "https://github.com/uxkin/agent",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/uxkin/agent.git",
+        "path": "plugins/mobile-app-design",
+        "sha": "0c44dd6e44f565643fcf45339fce19d0696f9b8c"
+      }
+    },
+    {
+      "name": "mobile-design-system",
+      "description": "Bootstrap a brand-new mobile app's design system as self-contained HTML + CSS — a token layer plus a full component catalogue (a living style guide with a Figma-style Dev Mode inspector and...",
+      "category": "mobile-game",
+      "homepage": "https://github.com/rikucherry1993/mobile-design-system-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rikucherry1993/mobile-design-system-skill.git"
+      }
+    },
+    {
+      "name": "mobile-release-check-play-and-app-store-readiness",
+      "description": "Check React Native, Flutter, Android and iOS projects before release: target SDK, debug signing, cleartext traffic, missing permission texts, hardcoded keys and version numbers.",
+      "category": "mobile-game",
+      "homepage": "https://github.com/petrovicistefan/claude-code-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/petrovicistefan/claude-code-plugins.git",
+        "path": "mobile-release-check"
+      }
+    },
+    {
+      "name": "model-builder",
+      "description": "DCF, LBO, 3-statement, comps - live in Excel",
+      "category": "finance",
+      "homepage": "https://github.com/anthropics/financial-services",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/financial-services.git",
+        "path": "plugins/agent-plugins/model-builder"
+      }
+    },
+    {
+      "name": "motion-reel",
+      "description": "Showreel-grade motion videos rendered from code: real product assets, a measured beat grid, a signed-off shot list, 2-D canvas and three.js 3-D on the GPU, synthesized score and SFX, a critique...",
+      "category": "media",
+      "homepage": "https://github.com/Aries-Spring/motion-reel",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Aries-Spring/motion-reel.git"
+      }
+    },
+    {
+      "name": "multi-mail",
+      "description": "Gmail, Outlook, Hotmail, iCloud and Fastmail mailboxes - several at once, one search across all.",
+      "category": "business",
+      "homepage": "https://github.com/lumman-lab/multi-mail",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/lumman-lab/multi-mail.git"
+      }
+    },
+    {
+      "name": "netsuite-suitecloud",
+      "description": "Develop NetSuite SuiteCloud solutions with SuiteScript, SDF, and best practices.",
+      "category": "data-ops",
+      "homepage": "https://github.com/oracle/netsuite-suitecloud-sdk",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/oracle/netsuite-suitecloud-sdk.git",
+        "path": "anthropic/netsuite-suitecloud",
+        "sha": "d2190aa97f11ac9efd0fb945cd15fcaa47e874ff"
+      }
+    },
+    {
+      "name": "noibu",
+      "description": "Connects Claude to the Noibu MCP server",
+      "category": "marketing",
+      "homepage": "https://github.com/Noibu/ai-plugin",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Noibu/ai-plugin.git",
+        "path": "src"
+      }
+    },
+    {
+      "name": "obsidian",
+      "description": "Work with local Obsidian vaults using the Obsidian CLI and skills for Markdown, Bases, Canvas, Sync and Publish, web extraction, and templates.",
+      "category": "documents",
+      "homepage": "https://github.com/obsidianmd/obsidian-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/obsidianmd/obsidian-skills.git",
+        "path": "plugins/obsidian"
+      }
+    },
+    {
+      "name": "online-writing",
+      "description": "A suite of skills for online writing based on 'The Art and Business of Online Writing.' Covers the full pipeline: discovering your writing purpose, content buckets, and voice tonality (English) or...",
+      "category": "writing",
+      "homepage": "https://github.com/DonHeidi/online-writing-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DonHeidi/online-writing-skills.git"
+      }
+    },
+    {
+      "name": "opencode-subagents",
+      "description": "Run Claude Code subagents on cheaper opencode models (DeepSeek, opencode Go) through a local MCP server, with background runs, resume, worktree isolation and permission prompts.",
+      "category": "agent-tools",
+      "homepage": "https://github.com/sebstaq/opencode-subagent-mcp",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sebstaq/opencode-subagent-mcp.git"
+      }
+    },
+    {
+      "name": "operations",
+      "description": "Optimize business operations — vendor management, process documentation, change management, capacity planning, and compliance tracking. Keep your organization running efficiently.",
+      "category": "business",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "operations"
+      }
+    },
+    {
+      "name": "owasp-security-audit",
+      "description": "Audits your codebase against the OWASP Top 10:2025 and produces an evidence-backed security report. Detects the actual stack and execution context, rates severity and confidence separately, masks...",
+      "category": "security",
+      "homepage": "https://github.com/ayman-benmada/owasp-security-audit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ayman-benmada/owasp-security-audit.git"
+      }
+    },
+    {
+      "name": "paper-search",
+      "description": "Search academic papers via OpenAlex — find papers by keyword, look up details by DOI, with pagination and sorting",
+      "category": "learning-research",
+      "homepage": "https://github.com/ykdojo/paper-search",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ykdojo/paper-search.git"
+      }
+    },
+    {
+      "name": "parallel",
+      "description": "Web search, web research, and web scraping for public pages. Search the web and read pages without an account. Find sources for a fact check or competitor analysis. Use Parallel as a web scraper...",
+      "category": "data-ops",
+      "homepage": "https://github.com/parallel-web/parallel-agent-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/parallel-web/parallel-agent-skills.git"
+      }
+    },
+    {
+      "name": "partsplan",
+      "description": "Datasheet evidence for firmware, PCB design and circuit review: find a part's manufacturer datasheet and read the page with the register map, pinout, electrical table, graph or application...",
+      "category": "coding",
+      "homepage": "https://github.com/bboinzg-dev/partsplan-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/bboinzg-dev/partsplan-plugin.git"
+      }
+    },
+    {
+      "name": "pdf-to-excel",
+      "description": "Convert PDF to Excel: extract tables from bank statements, invoices and reports into a clean .xlsx with real numbers, dates and merged multi-page tables.",
+      "category": "documents",
+      "homepage": "https://github.com/Cavada76/pdf-to-excel",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Cavada76/pdf-to-excel.git"
+      }
+    },
+    {
+      "name": "pdf-viewer",
+      "description": "View, annotate, and sign PDFs in a live interactive viewer. Mark up contracts, fill forms with visual feedback, stamp approvals, and place signatures — then download the annotated copy.",
+      "category": "documents",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "pdf-viewer"
+      }
+    },
+    {
+      "name": "perception-first-design",
+      "description": "Perception-First Design (PFD) — psychology-backed design framework. 5-layer dependency stack derives requirements from cognitive constraints before proposing solutions. Auto-activates on design,...",
+      "category": "design",
+      "homepage": "https://github.com/skovalik/perception-first-design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/skovalik/perception-first-design.git"
+      }
+    },
+    {
+      "name": "pitch-agent",
+      "description": "Comps, precedents, LBO to a branded pitch deck, end to end",
+      "category": "finance",
+      "homepage": "https://github.com/anthropics/financial-services",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/financial-services.git",
+        "path": "plugins/agent-plugins/pitch-agent"
+      }
+    },
+    {
+      "name": "playground",
+      "description": "Creates interactive HTML playgrounds — self-contained single-file explorers with visual controls, live preview, and prompt output with copy button",
+      "category": "design",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/playground"
+      }
+    },
+    {
+      "name": "plugin-dev",
+      "description": "Plugin development toolkit with skills for creating agents, commands, hooks, MCP integrations, and comprehensive plugin structure guidance",
+      "category": "agent-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/plugin-dev"
+      }
+    },
+    {
+      "name": "plugin-management",
+      "description": "Create, customize, and manage plugins tailored to your organization's tools and workflows. Configure MCP servers, adjust plugin behavior, and adapt templates to match how your team works.",
+      "category": "agent-tools",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "cowork-plugin-management"
+      }
+    },
+    {
+      "name": "pordee",
+      "description": "โหมดสื่อสารแบบกระชับสำหรับภาษาไทย+อังกฤษ ลด output token ~60-75% โดยพูดไทยสั้นๆ แต่ยังถูกต้องทาง technical (Pordee — terse Thai+English mode for Claude Code, cuts ~60-75% of output tokens while...",
+      "category": "writing",
+      "homepage": "https://github.com/kerlos/pordee",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kerlos/pordee.git"
+      }
+    },
+    {
+      "name": "presenton",
+      "description": "Create editable PowerPoint presentations, PDFs, and PNG slide images through Presenton's remote MCP connector.",
+      "category": "documents",
+      "homepage": "https://github.com/presenton/presenton-claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/presenton/presenton-claude-plugin.git"
+      }
+    },
+    {
+      "name": "preset-cli-skills",
+      "description": "Preset CLI skills for explicit shell, scripting, and CI/CD workflows driven by the `sup` CLI (PyPI package `superset-sup`). Use only for CLI workflows; do not use for MCP-only work or as a...",
+      "category": "data-ops",
+      "homepage": "https://github.com/preset-io/agent-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/preset-io/agent-skills.git",
+        "path": "plugins/preset-cli-skills"
+      }
+    },
+    {
+      "name": "privacy-legal",
+      "description": "Triages processing activities, generates PIAs, reviews DPAs as controller or processor, drafts DSAR responses within statutory timelines, and monitors policy drift against practice.",
+      "category": "legal",
+      "homepage": "https://github.com/anthropics/claude-for-legal",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-for-legal.git",
+        "path": "privacy-legal"
+      }
+    },
+    {
+      "name": "private-equity",
+      "description": "Private equity deal sourcing and workflow tools: company discovery, CRM integration, and founder outreach",
+      "category": "finance",
+      "homepage": "https://github.com/anthropics/financial-services",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/financial-services.git",
+        "path": "plugins/vertical-plugins/private-equity"
+      }
+    },
+    {
+      "name": "product-legal",
+      "description": "Reviews product launches against your risk calibration, answers 'is this a problem?' questions in minutes, checks marketing copy for claims that need substantiation, and flags upcoming launches...",
+      "category": "legal",
+      "homepage": "https://github.com/anthropics/claude-for-legal",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-for-legal.git",
+        "path": "product-legal"
+      }
+    },
+    {
+      "name": "product-marketing-toolkit",
+      "description": "Product marketing skills for AI agents: competitive intel, positioning review, claims audit, launch readiness, enablement, messaging, battlecards, and discovery.",
+      "category": "marketing",
+      "homepage": "https://github.com/Hyde-and-Larkin/product-marketing-toolkit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Hyde-and-Larkin/product-marketing-toolkit.git"
+      }
+    },
+    {
+      "name": "product-marketing",
+      "description": "Positioning and messaging skills for B2B SaaS PMMs: ICP, alternatives map, buyer personas, market context, brand voice, positioning statements, message house, proof points and messaging playbooks.",
+      "category": "marketing",
+      "homepage": "https://github.com/stefanoskarakasis/Product-Marketing-Skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/stefanoskarakasis/Product-Marketing-Skills.git",
+        "path": "pmm-positioning"
+      }
+    },
+    {
+      "name": "productivity",
+      "description": "Manage tasks, plan your day, and build up memory of important context about your work. Syncs with your calendar, email, and chat to keep everything organized and on track.",
+      "category": "business",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git",
+        "path": "productivity"
+      }
+    },
+    {
+      "name": "project-artifact",
+      "description": "Generate and publish a project status artifact — an opinionated, tabbed status page (overview & success criteria, the workstream sequence, next steps, plus background / plan / risks & open...",
+      "category": "documents",
+      "homepage": "https://github.com/anthropics/claude-plugins-official",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/project-artifact"
+      }
+    },
+    {
+      "name": "prompt-design",
+      "description": "Design, revise, evaluate and debug prompt artifacts - system prompts, agent and skill definitions, rule files, tool contracts, graders - for any model. Asks for the target model, delivery context...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/bogheorghiu/prompt-design",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/bogheorghiu/prompt-design.git"
+      }
+    },
+    {
+      "name": "prompt-engineer",
+      "description": "Say what you need in one line: it asks for the rules you left out, each with an answer ready, writes a structured prompt you can reuse, attacks its own draft and fixes the weak spots before you...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/HighMarck17/prompt-engineer",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/HighMarck17/prompt-engineer.git",
+        "path": "plugins/prompt-engineer"
+      }
+    },
+    {
+      "name": "prompt-enhancer",
+      "description": "Turn a rough prompt or coding task into a clear, ready-to-send prompt. Paste your draft, get one rewritten version. It never runs the task.",
+      "category": "agent-tools",
+      "homepage": "https://github.com/bitcompool/prompt-enhancer-claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/bitcompool/prompt-enhancer-claude-plugin.git"
+      }
+    },
+    {
+      "name": "prompt-master",
+      "description": "Rewrites a rough prompt into a clear one and answers it, or tells you which Claude model and effort level to use. Presets shape the rewrite for code, email, study and research prompts. Type pm...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/nishkarsh-shah/prompt-master",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nishkarsh-shah/prompt-master.git",
+        "path": "claude/plugin"
+      }
+    },
+    {
+      "name": "prompt-optimizer",
+      "description": "Turn a rough draft into a clear, ready-to-send prompt for any AI. Returns one improved prompt; never runs the task.",
+      "category": "agent-tools",
+      "homepage": "https://github.com/bitcompool/prompt-optimizer-claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/bitcompool/prompt-optimizer-claude-plugin.git"
+      }
+    },
+    {
+      "name": "qa-bug-hunter",
+      "description": "Finds, reproduces, and confirms bugs in frontend or backend code and reports them with evidence — read-only on your codebase (it never fixes). Confirms via the project's own unit tests; an...",
+      "category": "coding",
+      "homepage": "https://github.com/MartinHar/qa-bug-hunter",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/MartinHar/qa-bug-hunter.git"
+      }
+    },
+    {
+      "name": "rampstack-seo",
+      "description": "Focused SEO skills: keyword research, on-page and technical audits, AI-search optimization, traffic diagnosis, site-health triage, competitor and content audits, and programmatic SEO, with content...",
+      "category": "marketing",
+      "homepage": "https://github.com/rampstackco/claude-skills-seo",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rampstackco/claude-skills-seo.git"
+      }
+    },
+    {
+      "name": "react-native-best-practices",
+      "description": "React Native performance, Metro bundler optimization, FlatList/ScrollView guidance, Expo vs bare workflow decision matrix, and React Navigation patterns for Claude Code.",
+      "category": "mobile-game",
+      "homepage": "https://github.com/petro-nazarenko/mobile-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/petro-nazarenko/mobile-skills.git"
+      }
+    },
+    {
+      "name": "recruiter-panel",
+      "description": "Resume review panel and interview prep for any AI coding agent: independent recruiter reviews, ATS-style scoring and mock interviewer",
+      "category": "life-career",
+      "homepage": "https://github.com/111vandit111/ai-dev-team",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/111vandit111/ai-dev-team.git",
+        "path": "plugins/recruiter-panel"
+      }
+    },
+    {
+      "name": "remotion",
+      "description": "Create videos with React. On request, Remotion writes project files, assets and configuration, and installs or updates project dependencies.",
+      "category": "media",
+      "homepage": "https://github.com/remotion-dev/claude-code-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/remotion-dev/claude-code-plugin.git"
+      }
+    },
+    {
+      "name": "render-visual-skill",
+      "description": "Architecture diagrams, presentation slides, social cards, code snippets and device mockups — authored as HTML/SVG and rendered to crisp PNGs by a local headless Chromium. Includes a 55-part...",
+      "category": "documents",
+      "homepage": "https://github.com/imshaikot/render-visual-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/imshaikot/render-visual-skill.git"
+      }
+    },
+    {
+      "name": "research-desk",
+      "description": "Research work you can stand behind: check that references are real, take faithful notes on a paper, compare papers, draft related work from your own sources, review a draft like a referee, decide...",
+      "category": "learning-research",
+      "homepage": "https://github.com/najikay/claude-research-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/najikay/claude-research-skills.git"
+      }
+    },
+    {
+      "name": "research-integrity",
+      "description": "Keeps a research claim inside the evidence that supports it. Labels how each claim is known, records sources that did not load, and requires a check that can fail. Instructions only: it sends...",
+      "category": "learning-research",
+      "homepage": "https://github.com/ChaseHendrick/Research-Integrity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ChaseHendrick/Research-Integrity.git",
+        "path": "plugins/research-integrity"
+      }
+    },
+    {
+      "name": "research-paper-writing",
+      "description": "Write, revise and review research papers paragraph by paragraph, with traceable evidence, verified citations and venue rules: TMLR by default, any venue's own template, and ready profiles for...",
+      "category": "learning-research",
+      "homepage": "https://github.com/nikhileshnarkhede/research-paper-writing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nikhileshnarkhede/research-paper-writing.git"
+      }
+    },
+    {
+      "name": "reverse-engineering",
+      "description": "Reverse engineering skill for Claude Code and other AI coding agents.",
+      "category": "security",
+      "homepage": "https://github.com/EncidXVII/claude-reverse-engineering-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/EncidXVII/claude-reverse-engineering-skill.git"
+      }
+    },
+    {
+      "name": "rill",
+      "description": "Skills for developing and querying projects in the Rill business intelligence platform",
+      "category": "data-ops",
+      "homepage": "https://github.com/rilldata/agent-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rilldata/agent-skills.git"
+      }
+    },
+    {
+      "name": "roblox-dev",
+      "description": "Roblox/Luau game development toolkit: exploit-proof remotes, safe DataStores, strict typing, performance, architecture, UI and testing patterns from real production game development. Skills...",
+      "category": "mobile-game",
+      "homepage": "https://github.com/ivar-anon/roblox-dev",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ivar-anon/roblox-dev.git"
+      }
+    },
+    {
+      "name": "roterminal",
+      "description": "Live Roblox player counts, multi-stream earnings, Creator Rewards, charts, trends, Marketplace & your studio analytics.",
+      "category": "mobile-game",
+      "homepage": "https://github.com/elijahmadonia/roterminal-ai",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/elijahmadonia/roterminal-ai.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "rtl-chat-fixer",
+      "description": "Fixes jumbled RTL text in Cowork/Claude Desktop chat by teaching Claude how to structure mixed-direction responses for Hebrew, Arabic, Persian, Urdu and other RTL languages.",
+      "category": "writing",
+      "homepage": "https://github.com/MSApps-Mobile/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MSApps-Mobile/claude-plugins.git",
+        "path": "plugins/rtl-chat-fixer"
+      }
+    },
+    {
+      "name": "rust-anything",
+      "description": "Migrate your app to Rust, one piece at a time, checked against the original's recorded behavior at every step: profile, bridge, record, diff, bench, shadow and gate, for TypeScript/JavaScript,...",
+      "category": "coding",
+      "homepage": "https://github.com/erkamyaman/rust-anything",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/erkamyaman/rust-anything.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "s-p-global",
+      "description": "S&P Global - Financial data and analytics skills including company tearsheets, earnings previews, and transaction summaries",
+      "category": "finance",
+      "homepage": "https://github.com/kensho-technologies/spglobal-agent-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kensho-technologies/spglobal-agent-skills.git",
+        "path": "plugins/spglobal-plugin"
+      }
+    },
+    {
+      "name": "safe-anything",
+      "description": "Find the holes before someone else does: scan code, secrets, mobile and cloud config, dependencies and the AI agent setup around them, from Claude Code over MCP.",
+      "category": "security",
+      "homepage": "https://github.com/erkamyaman/safe-anything",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/erkamyaman/safe-anything.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "samautomation-workflows",
+      "description": "Build or repair importable n8n workflow JSON, check its structure and test valid, duplicate and invalid events in isolation. Includes a read-only checker and a manual fixture tested on n8n 2.23.4....",
+      "category": "data-ops",
+      "homepage": "https://github.com/smrht/samautomation-workflows",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/smrht/samautomation-workflows.git"
+      }
+    },
+    {
+      "name": "sana-from-workday",
+      "description": "Use Sana in Claude to get answers and take action in Workday without switching tools. Sana uses only the Workday information each person is allowed to see. The same permissions, approval chains,...",
+      "category": "business",
+      "homepage": "https://github.com/Workday/everywhere",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Workday/everywhere.git",
+        "path": "plugins/sana"
+      }
+    },
+    {
+      "name": "sap-mdk-server",
+      "description": "Model Context Protocol (MCP) server for AI-assisted development of MDK applications.",
+      "category": "data-ops",
+      "homepage": "https://github.com/SAP/mdk-mcp-server",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SAP/mdk-mcp-server.git"
+      }
+    },
+    {
+      "name": "scientific-coding-skill",
+      "description": "Principles and rules for writing faithful scientific code. Scientific code serves truth, not users. This plugin teaches Claude the fundamental differences between scientific and industry coding.",
+      "category": "learning-research",
+      "homepage": "https://github.com/cemde/Scientific-Coding-Skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cemde/Scientific-Coding-Skill.git"
+      }
+    },
+    {
+      "name": "scout",
+      "description": "Web research plugin that thinks before it searches. Query design, multi-engine search, privacy-aware fetching.",
+      "category": "data-ops",
+      "homepage": "https://github.com/shidoyu/scout",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/shidoyu/scout.git"
+      }
+    },
+    {
+      "name": "searchfit-seo",
+      "description": "Free AI-powered SEO toolkit — audit websites, plan content strategy, optimize pages, generate schema markup, cluster keywords, and track AI visibility. Works with any website or codebase.",
+      "category": "marketing",
+      "homepage": "https://github.com/searchfit/searchfit-seo",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/searchfit/searchfit-seo.git"
+      }
+    },
+    {
+      "name": "security-audit-loop-by-ateam",
+      "description": "Audit, fix, verify, repeat. A security audit loop for software projects: open-source scanners for secrets, code, dependencies, infrastructure and CI, plus its own review of access control,...",
+      "category": "security",
+      "homepage": "https://github.com/ateamsoftsolutio/ateam-security-audit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ateamsoftsolutio/ateam-security-audit.git"
+      }
+    },
+    {
+      "name": "securitymaxxing",
+      "description": "Evidence-based application security for Claude Code. Slash commands that audit your codebase for real, exploitable vulnerabilities (OWASP Top 10, API Top 10, LLM Top 10) with file:line proof and...",
+      "category": "security",
+      "homepage": "https://github.com/kenjichristopherv-del/securitymaxxing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kenjichristopherv-del/securitymaxxing.git"
+      }
+    },
+    {
+      "name": "senior-engineering-partner",
+      "description": "A strict code reviewer, pair programmer, debugger, and mentor for Python, Bash, Google Apps Script, and JavaScript — a security-first, phase-aware engineering discipline with an enforced spec →...",
+      "category": "coding",
+      "homepage": "https://github.com/bjgreenberg/senior-engineering-partner",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/bjgreenberg/senior-engineering-partner.git"
+      }
+    },
+    {
+      "name": "sentry",
+      "description": "Sentry Plugin for Claude Code to help with debugging including MCP and skill capabilities.",
+      "category": "data-ops",
+      "homepage": "https://github.com/getsentry/plugin-claude",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/getsentry/plugin-claude.git"
+      }
+    },
+    {
+      "name": "seo-aeo-geo-ultimate",
+      "description": "An autonomous SEO, AEO, GEO, and AI-search router that screens 27 evidence-first skills, executes every applicable specialist workflow, and returns one consolidated result.",
+      "category": "marketing",
+      "homepage": "https://github.com/oegeyilmaz9/seo-aeo-geo-ultimate",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/oegeyilmaz9/seo-aeo-geo-ultimate.git"
+      }
+    },
+    {
+      "name": "seo-audit-kit",
+      "description": "SEO audit, website audit, technical SEO, on-page SEO and ecommerce SEO for your own site, Shopify or online store, WordPress site or blog. Use it when pages are not indexed or not showing up on...",
+      "category": "marketing",
+      "homepage": "https://github.com/grayskripko/marketing-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/grayskripko/marketing-skills.git",
+        "path": "plugins/seo-audit"
+      }
+    },
+    {
+      "name": "seo-geo-aeo-optimizer---automations.app",
+      "description": "Start with a free website audit at https://automations.app/seo-optimizer/. Then use 19 skills for technical SEO, GEO, AEO, and AI search readiness. Check robots.txt, sitemaps, indexing,...",
+      "category": "marketing",
+      "homepage": "https://github.com/email-marketing-skills-hub/seo-geo-aeo-optimizer-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/email-marketing-skills-hub/seo-geo-aeo-optimizer-skills.git"
+      }
+    },
+    {
+      "name": "seo-geo-consultant",
+      "description": "Senior SEO & GEO consultant skill for Claude Code. Audits, strategizes, and implements technical SEO, content optimization, structured data, and AI search visibility for SaaS and web applications.",
+      "category": "marketing",
+      "homepage": "https://github.com/AndreasH96/seo-geo-consultant",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AndreasH96/seo-geo-consultant.git"
+      }
+    },
+    {
+      "name": "seo-gsc-wizard",
+      "description": "Analyze your Google Search Console, Bing and GA4 data in Claude. Run SEO site audits, find content decay, cannibalization and quick wins, check indexing, and get weekly reports.",
+      "category": "marketing",
+      "homepage": "https://github.com/jbobbink/seo-gsc-wizard",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jbobbink/seo-gsc-wizard.git"
+      }
+    },
+    {
+      "name": "seo-writers",
+      "description": "An evidence-safe editorial workflow with scoped coordination, specialist delegation, selective reruns, and independent final reader review for SEO articles.",
+      "category": "marketing",
+      "homepage": "https://github.com/flexim-io/seo-writers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/flexim-io/seo-writers.git"
+      }
+    },
+    {
+      "name": "serpapi",
+      "description": "Search Google, Amazon, Walmart, YouTube, and 100+ engines via SerpApi",
+      "category": "data-ops",
+      "homepage": "https://github.com/serpapi/serpapi-claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/serpapi/serpapi-claude-plugin.git"
+      }
+    },
+    {
+      "name": "setup-audit",
+      "description": "Audit Claude Code configuration, usage, and common setup risks against current docs. Get evidence-backed security, cost, learning, and optional readiness findings, readable reports, and approved...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/senzelden/claude-setup-audit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/senzelden/claude-setup-audit.git",
+        "path": "plugins/setup-audit"
+      }
+    },
+    {
+      "name": "skill-doctor",
+      "description": "Audits, diagnoses, and upgrades your Claude Code skills and agents",
+      "category": "agent-tools",
+      "homepage": "https://github.com/amaljithkuttamath/skill-doctor",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amaljithkuttamath/skill-doctor.git"
+      }
+    },
+    {
+      "name": "skilldb",
+      "description": "Find and compare reusable AI agent skills using public catalog metadata and short previews.",
+      "category": "agent-tools",
+      "homepage": "https://github.com/latentsmurf/skilldb-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/latentsmurf/skilldb-plugins.git",
+        "path": "claude/skilldb"
+      }
+    },
+    {
+      "name": "slideworks",
+      "description": "Build consulting-grade PowerPoint decks from Slideworks' curated library: browses its reference slides and core layouts for each slide, renders the deck on the Slideworks master, inserts it once.",
+      "category": "documents",
+      "homepage": "https://github.com/slideworks-io/slideworks-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/slideworks-io/slideworks-plugin.git"
+      }
+    },
+    {
+      "name": "slop-stopper",
+      "description": "Stop sounding like everyone else on the internet. We deserve better. Slop Stopper is a final review for anything you publish or send: it removes AI tells and formulaic writing, improves structure...",
+      "category": "writing",
+      "homepage": "https://github.com/killclickie/happyinternet",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/killclickie/happyinternet.git"
+      }
+    },
+    {
+      "name": "smooth-ux",
+      "description": "Make a web app feel responsive: every click answers (pressed, busy, done), optimistic UI with revert, content-shaped skeletons, instant route feedback and cheap motion. For React and Next.js front...",
+      "category": "design",
+      "homepage": "https://github.com/thinhledev/smooth-ux",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/thinhledev/smooth-ux.git"
+      }
+    },
+    {
+      "name": "social-media-studio",
+      "description": "Draft, publish, and schedule social posts with images, videos, thread chains, and automatic first comments on the social accounts connected to your So-me Studio workspace.",
+      "category": "marketing",
+      "homepage": "https://github.com/7t1-studio/Social-media-scheduler-claude-connector",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/7t1-studio/Social-media-scheduler-claude-connector.git"
+      }
+    },
+    {
+      "name": "sonar-aso",
+      "description": "App Store Optimization for the App Store and Google Play: keyword research, metadata optimization, competitor analysis, ASO audits, review mining, revenue estimates, top charts, rank tracking, and...",
+      "category": "marketing",
+      "homepage": "https://github.com/trysonar/skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/trysonar/skills.git"
+      }
+    },
+    {
+      "name": "soundweaver",
+      "description": "Adds high-quality, contextual sound effects to web projects. Ships 52 ready-to-play, self-contained UI sounds (real WAV files + inline base64) plus a richly labeled library so Claude can pick the...",
+      "category": "media",
+      "homepage": "https://github.com/uaredumb/SoundWeaver",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/uaredumb/SoundWeaver.git"
+      }
+    },
+    {
+      "name": "spanner",
+      "description": "Connect and interact with Spanner data using natural language.",
+      "category": "data-ops",
+      "homepage": "https://github.com/GoogleCloudPlatform/spanner-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/GoogleCloudPlatform/spanner-plugin.git"
+      }
+    },
+    {
+      "name": "spec-security-review",
+      "description": "Structured, evidence-based security reviews: SAST, SCA, authorization, XSS, supply-chain and AI/LLM tracks, with exact files, lines, source-to-sink traces, impact and remediation. Read-only by...",
+      "category": "security",
+      "homepage": "https://github.com/trackmind-ai/spec-security-review",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/trackmind-ai/spec-security-review.git"
+      }
+    },
+    {
+      "name": "stitch-build",
+      "description": "Code generation and build tools for Google Stitch: convert designs to React components, create Remotion walkthroughs, and integrate shadcn/ui.",
+      "category": "design",
+      "homepage": "https://github.com/google-labs-code/stitch-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/google-labs-code/stitch-skills.git",
+        "path": "plugins/stitch-build"
+      }
+    },
+    {
+      "name": "stitch-design",
+      "description": "Design workflows for Google Stitch: convert code to designs, generate screens, manage design systems, extract HTML, and upload assets.",
+      "category": "design",
+      "homepage": "https://github.com/google-labs-code/stitch-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/google-labs-code/stitch-skills.git",
+        "path": "plugins/stitch-design"
+      }
+    },
+    {
+      "name": "stitch-utilities",
+      "description": "Design utilities for Google Stitch: generate DESIGN.md specs, create SITE.md constitutions, enhance prompts, and run stitch-loop workflows.",
+      "category": "design",
+      "homepage": "https://github.com/google-labs-code/stitch-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/google-labs-code/stitch-skills.git",
+        "path": "plugins/stitch-utilities"
+      }
+    },
+    {
+      "name": "strategy-frameworks",
+      "description": "Strategic Thinking Agent — meta-router for 47 business strategy frameworks (Porter Five Forces/Value Chain/Generic Strategies, Drucker MBO/5Q, BSC, Blue Ocean, Wardley Mapping, BCG Matrix, BMC,...",
+      "category": "business",
+      "homepage": "https://github.com/ironyjk/strategy-frameworks",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ironyjk/strategy-frameworks.git"
+      }
+    },
+    {
+      "name": "streamline-icons",
+      "description": "Insert PNG and SVG icons, illustrations, elements and emojis from Streamline, plus open-source sets like Lucide, Heroicons, Phosphor and Font Awesome.",
+      "category": "design",
+      "homepage": "https://github.com/webalys-hq/agent-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/webalys-hq/agent-plugins.git",
+        "path": "plugins/streamline-icons"
+      }
+    },
+    {
+      "name": "study-desk",
+      "description": "Learn material you already have, honestly: flashcards, practice questions and mock exams drawn only from your notes, slides or textbook, each tied to its passage; grading that says what was right,...",
+      "category": "learning-research",
+      "homepage": "https://github.com/najikay/claude-study-desk",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/najikay/claude-study-desk.git"
+      }
+    },
+    {
+      "name": "studypath",
+      "description": "Turn any topic into a time-boxed learning path from real lessons: searches Coursera, Udemy Business and O'Reilly through their connectors, vets each source, adds practice and checkpoints, then (on...",
+      "category": "learning-research",
+      "homepage": "https://github.com/anton2yakovlev/studypath",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/anton2yakovlev/studypath.git"
+      }
+    },
+    {
+      "name": "superme-superme-ai",
+      "description": "Think it through with the people who’ve done the work. SuperMe brings perspectives from top operator profiles across product, growth, and marketing. Ask for advice, ideas, or feedback, and you’ll...",
+      "category": "business",
+      "homepage": "https://github.com/superme-ai/superme-plugins",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/superme-ai/superme-plugins.git"
+      }
+    },
+    {
+      "name": "swiftui-app-design",
+      "description": "Build SwiftUI screens and flows that feel like a real iPhone app: native navigation, lists, forms and sheets, Dynamic Type, dark mode and accessibility, onboarding, paywalls and settings planned...",
+      "category": "mobile-game",
+      "homepage": "https://github.com/uxkin/agent",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/uxkin/agent.git",
+        "path": "plugins/swiftui-app-design",
+        "sha": "0d9eef2dba685fe3c898145506fd0e81ac5a6e9a"
+      }
+    },
+    {
+      "name": "swiftui-guidance-for-macos",
+      "description": "Expert SwiftUI guidance for macOS apps — runtime-level understanding of observation, concurrency, view identity, and platform integration. Built from developing a production macOS browser.",
+      "category": "mobile-game",
+      "homepage": "https://github.com/kageroumado/swiftui-macos-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kageroumado/swiftui-macos-skill.git"
+      }
+    },
+    {
+      "name": "synthflow",
+      "description": "Connects Claude Code to the Synthflow AI voice-agent platform through its hosted MCP server, with skills for reviewing and reporting on calls, diagnosing failed calls, debugging failing actions...",
+      "category": "data-ops",
+      "homepage": "https://github.com/SynthFlowAI/AnthropicPlugin",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/SynthFlowAI/AnthropicPlugin.git",
+        "path": "plugins/synthflow"
+      }
+    },
+    {
+      "name": "tavily",
+      "description": "Build AI applications with real-time web data using Tavily's search, extract, crawl, and research APIs.",
+      "category": "data-ops",
+      "homepage": "https://github.com/tavily-ai/skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tavily-ai/skills.git"
+      }
+    },
+    {
+      "name": "teach-me",
+      "description": "Adaptive, evidence-backed teaching in English and simplified Modern Standard Arabic.",
+      "category": "learning-research",
+      "homepage": "https://github.com/ahmed3bead/teach-me",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ahmed3bead/teach-me.git"
+      }
+    },
+    {
+      "name": "theboardroom",
+      "description": "An AI executive board of directors (CEO, CFO, COO, CLO, CISO sub-agent personas) that vets business ideas, debates them from each role's perspective, and delivers an integrated Go/No-Go board...",
+      "category": "business",
+      "homepage": "https://github.com/kevinmhorvath/theboardroom",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kevinmhorvath/theboardroom.git"
+      }
+    },
+    {
+      "name": "thinking-partner",
+      "description": "A deterministic thinking partner that challenges assumptions and applies 150+ mental models to sharpen decisions, solve problems, and think more clearly. Features orientation detection, cognitive...",
+      "category": "business",
+      "homepage": "https://github.com/mattnowdev/thinking-partner",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mattnowdev/thinking-partner.git"
+      }
+    },
+    {
+      "name": "together-ai-skills",
+      "description": "Agent Skills for Together AI platform — inference, training, embeddings, audio, video, images, function calling, and infrastructure",
+      "category": "data-ops",
+      "homepage": "https://github.com/togethercomputer/skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/togethercomputer/skills.git"
+      }
+    },
+    {
+      "name": "token-efficiency-audit",
+      "description": "SOSA Level 3 plugin that audits and optimizes token usage across skills, scheduled tasks, plugins, and MCP connectors. Enforces the Orchestrated pillar's efficiency requirements (O6).",
+      "category": "agent-tools",
+      "homepage": "https://github.com/MSApps-Mobile/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MSApps-Mobile/claude-plugins.git",
+        "path": "plugins/token-efficiency-audit"
+      }
+    },
+    {
+      "name": "token-saver",
+      "description": "Reduce input token consumption in long Claude Code / CodeBuddy sessions through compact output, layered conversation snapshots (detailed + distilled), selective export, and a concept-organized...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/asdjasdsad/token-saver",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/asdjasdsad/token-saver.git"
+      }
+    },
+    {
+      "name": "token-shield",
+      "description": "A playbook skill that cuts Claude Code token spend: sourced prompt cache rules, session boundary decisions, model tier routing, plugin and MCP pruning, output discipline, and a durable-memory...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/khalilmaaouni/token-shield",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/khalilmaaouni/token-shield.git"
+      }
+    },
+    {
+      "name": "token-usage",
+      "description": "Attribute Claude Code and Cowork token usage to the work that consumed it — per-command, per-skill, per-agent and per-model breakdowns, cross-session history, live session ledger, cost estimates,...",
+      "category": "agent-tools",
+      "homepage": "https://github.com/Wicked-Sick-Ltd/token-usage",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Wicked-Sick-Ltd/token-usage.git"
+      }
+    },
+    {
+      "name": "trading-skills-by-valuedge",
+      "description": "Research stock trading setups, calculate risk, test historical strategies, and review trading performance with ValuEdge.",
+      "category": "finance",
+      "homepage": "https://github.com/valuedge-app/valuedge-mcp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/valuedge-app/valuedge-mcp.git",
+        "path": "plugins/valuedge-trading-skills"
+      }
+    },
+    {
+      "name": "transcribe-so",
+      "description": "Transcribe audio and video (YouTube, podcasts, uploads) into speaker-labelled transcripts with chapters, cited Q&A, word timings, subtitles, and hosted captioned clips, via the transcribe.so...",
+      "category": "media",
+      "homepage": "https://github.com/shsunmoonlee/transcribe-so-claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/shsunmoonlee/transcribe-so-claude-plugin.git"
+      }
+    },
+    {
+      "name": "travel-vibes-trip-itineraries",
+      "description": "Plan and book your whole trip in one place. Travel Vibes helps you plan trips by turning your preferences into full, bookable itineraries. Get a day-by-day plan with flights, accommodation,...",
+      "category": "life-career",
+      "homepage": "https://github.com/Travel-Vibes-AI/travel-vibes-claude-plugin",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Travel-Vibes-AI/travel-vibes-claude-plugin.git"
+      }
+    },
+    {
+      "name": "truthstone-practices",
+      "description": "Six instruction-only skills that guide a coding agent to show evidence before saying a task is done: a requirement ledger, file:line grounding, scope checks, proportional planning, a pre-flight...",
+      "category": "coding",
+      "homepage": "https://github.com/tohin003/Truthstone",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tohin003/Truthstone.git",
+        "path": "plugins/truthstone-practices"
+      }
+    },
+    {
+      "name": "ui-design-review",
+      "description": "Review any app or website screen the way a senior designer would: look at the rendered result on phone and desktop, list what to fix most important first, fix the issues you pick in your app's own...",
+      "category": "design",
+      "homepage": "https://github.com/uxkin/agent",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/uxkin/agent.git",
+        "path": "plugins/ui-design-review",
+        "sha": "ebd88d28adf427d94215e13f37a94a4d0eb469b4"
+      }
+    },
+    {
+      "name": "ui-motion-kit",
+      "description": "Platform-agnostic skills for premium, consistent UI motion: motion system, design tokens, micro-interactions, animated mockups, intro stories and UI states.",
+      "category": "design",
+      "homepage": "https://github.com/Leo5661/ui-motion-kit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Leo5661/ui-motion-kit.git",
+        "path": "plugins/ui-motion-kit"
+      }
+    },
+    {
+      "name": "ui-ux-behaves",
+      "description": "A design-system-agnostic UI/UX rule suite for software people depend on: every screen state gets a behave key (table.noResults, field.invalid, action.undo) with rules for accessibility,...",
+      "category": "design",
+      "homepage": "https://github.com/lohbrandt/ui-ux-behaves",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/lohbrandt/ui-ux-behaves.git"
+      }
+    },
+    {
+      "name": "ultrapowers-dev",
+      "description": "Development skills for Claude Code: language best practices, framework patterns, architecture, testing, and AI agent patterns",
+      "category": "coding",
+      "homepage": "https://github.com/ennio-datatide/ultrapowers-dev",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ennio-datatide/ultrapowers-dev.git"
+      }
+    },
+    {
+      "name": "unity-perf",
+      "description": "Unity / C# performance optimization and code standards skill library. Three skills: performance optimization, zero-GC engineering plans, and code standards & review.",
+      "category": "mobile-game",
+      "homepage": "https://github.com/tianzhiying/Unity-perf",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tianzhiying/Unity-perf.git"
+      }
+    },
+    {
+      "name": "ux-ui-audit",
+      "description": "Evidence-backed UX/UI and accessibility audit. Browser probes measure WCAG contrast, tap targets, focus-ring contrast, Hick and Fitts indices, design-system conformance and Gestalt geometry, plus...",
+      "category": "design",
+      "homepage": "https://github.com/uxbyissa/ux-ui-audit",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/uxbyissa/ux-ui-audit.git"
+      }
+    },
+    {
+      "name": "vectorlab-ui-ux-skills",
+      "description": "VectorLab UI/UX, microcopy, and visual taste skills: low-friction, high-taste interfaces for any frontend stack.",
+      "category": "design",
+      "homepage": "https://github.com/VectorLabAU/skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/VectorLabAU/skills.git"
+      }
+    },
+    {
+      "name": "venture-capital-intelligence",
+      "description": "9 skills for venture capital intelligence. 3 run on pure Claude reasoning. 6 run Claude + Python for deterministic outputs — screening startups, modeling financials, sizing markets, computing cap...",
+      "category": "finance",
+      "homepage": "https://github.com/isanthoshgandhi/venture-capital-intelligence",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/isanthoshgandhi/venture-capital-intelligence.git"
+      }
+    },
+    {
+      "name": "vibeleads-b2b-lead-finder",
+      "description": "Context-aware B2B prospecting, enrichment, email quality, feedback, visual reports and bounded recurring research skills.",
+      "category": "business",
+      "homepage": "https://github.com/khadinakbarlabs/vibeleads-plugin",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/khadinakbarlabs/vibeleads-plugin.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "video-creation-skills",
+      "description": "Branded, narrated videos made by Claude: concept explainers, product demos recorded from your web app, macOS app or terminal, tutorials, launch clips and 9:16 reels, with word-synced captions....",
+      "category": "media",
+      "homepage": "https://github.com/atlan-oss/video-creation-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/atlan-oss/video-creation-skills.git"
+      }
+    },
+    {
+      "name": "video-generator-megascenes-app",
+      "description": "Motion card studio: turn ordered text cards into a finished MP4 with animated titles, accent shapes and transitions, saved in your MegaScenes library. Cards rendered locally without a generative...",
+      "category": "media",
+      "homepage": "https://github.com/megascenes-app/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/megascenes-app/claude-plugins.git",
+        "path": "video-generator-megascenesapp",
+        "sha": "e5c0900fadd5b287b7269dd844aa3ea26f152e10"
+      }
+    },
+    {
+      "name": "video-shotcraft",
+      "description": "Craft cinematic product videos with Remotion using shot recipes, motion previews, reusable components, SFX, and a production-ready template.",
+      "category": "media",
+      "homepage": "https://github.com/Vincentwei1021/video-shotcraft",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Vincentwei1021/video-shotcraft.git",
+        "sha": "5ddbf521038b0a7accfb6dc1e0a9eb29c67277ab"
+      }
+    },
+    {
+      "name": "videodb",
+      "description": "Video editing, transcripts, summaries, clips, highlights, Shorts and Reels, subtitles and video search. Answers, summaries and translations come from VideoDB's hosted AI models. The VideoDB server...",
+      "category": "media",
+      "homepage": "https://github.com/video-db/skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/video-db/skills.git"
+      }
+    },
+    {
+      "name": "warp",
+      "description": "Warp terminal integration for Claude Code - native notifications, and more to come",
+      "category": "agent-tools",
+      "homepage": "https://github.com/warpdotdev/claude-code-warp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/warpdotdev/claude-code-warp.git",
+        "path": "plugins/warp"
+      }
+    },
+    {
+      "name": "watch-video",
+      "description": "Make Claude watch any video. Local file, public URL (yt-dlp), or Jira attachment (fully automated). Extracts keyframes with ffmpeg, transcribes with local faster-whisper or hosted Groq/OpenAI...",
+      "category": "media",
+      "homepage": "https://github.com/MarcinSufa/claude-watch-video",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/MarcinSufa/claude-watch-video.git"
+      }
+    },
+    {
+      "name": "website-design",
+      "description": "Design and build websites and landing pages that look like a real product, not AI output: pick a design direction from real websites, write it down as a DESIGN.md, build pages that work on phone...",
+      "category": "design",
+      "homepage": "https://github.com/uxkin/agent",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/uxkin/agent.git",
+        "path": "plugins/website-design",
+        "sha": "07e8f5f61421c7268fddc1511878fb09945da854"
+      }
+    },
+    {
+      "name": "website-quality-checker",
+      "description": "Webpage quality evaluator based on Google Search Quality Rater Guidelines (QRG). Inspects page purpose, MC quality, E-E-A-T, reputation, and spam signals to produce a graded report (S/A/B/C/D).",
+      "category": "design",
+      "homepage": "https://github.com/llqqssttyy/website-quality-checker",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/llqqssttyy/website-quality-checker.git"
+      }
+    },
+    {
+      "name": "wordpress-mcp",
+      "description": "Manage WordPress sites through the WordPress MCP Adapter — content, admin, WooCommerce, and more",
+      "category": "marketing",
+      "homepage": "https://github.com/MSApps-Mobile/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MSApps-Mobile/claude-plugins.git",
+        "path": "plugins/wordpress-mcp"
+      }
+    },
+    {
+      "name": "workos",
+      "description": "Set up WorkOS AuthKit with no account: npx workos@latest install provisions an environment you can claim later. Also covers SSO, Directory Sync, RBAC, Vault, Audit Logs, migrations, and API...",
+      "category": "data-ops",
+      "homepage": "https://github.com/workos/skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/workos/skills.git",
+        "path": "plugins/workos"
+      }
+    },
+    {
+      "name": "wowissan",
+      "description": "เว้าอีสาน (wowissan) — ให้ Claude เว้าภาษาอีสานเท่านั้น เปิดด้วย /issanmode on ปิดด้วย /issanmode off (ค่าเริ่มต้นปิด) | Isan dialect mode for Claude Code.",
+      "category": "writing",
+      "homepage": "https://github.com/notchanakan/wowissan",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/notchanakan/wowissan.git"
+      }
+    },
+    {
+      "name": "writing-desk",
+      "description": "Write from what you actually have, and see every change: edits with a change table, honest reviews against your brief or rubric, outlines and drafts built only from your notes with gaps marked,...",
+      "category": "writing",
+      "homepage": "https://github.com/najikay/claude-writing-desk",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/najikay/claude-writing-desk.git"
+      }
+    },
+    {
+      "name": "writing-process",
+      "description": "A staged writing workflow for any written or spoken composition, however big or small - essays, proposals, cover letters, speeches, and more - Prewriting, Writing, Postwriting - built on the...",
+      "category": "writing",
+      "homepage": "https://github.com/natejungtechcomm/writing-process",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/natejungtechcomm/writing-process.git"
+      }
+    },
+    {
+      "name": "writing-quality",
+      "description": "Intent-aware drafting, rewriting, detect-only review, claim boundaries, and final prose validation.",
+      "category": "writing",
+      "homepage": "https://github.com/Israelmusondaayliffe/plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Israelmusondaayliffe/plugins.git",
+        "path": "plugins/writing-quality"
+      }
+    },
+    {
+      "name": "writing-skills",
+      "description": "21 production writing-style skills for AI agents: 14 measurable frameworks (plain language, ASD-STE100, AP journalism, GOV.UK, Microsoft style, Google SRE postmortems, Amazon PR/FAQ, de-AI) and 7...",
+      "category": "writing",
+      "homepage": "https://github.com/surendranb/writing-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/surendranb/writing-skills.git"
+      }
+    },
+    {
+      "name": "writing-with-agents",
+      "description": "10 specialized writing skills implementing Betty Flowers' Madman-Architect-Carpenter-Judge framework with Bryan Garner's whirlybird technique, SEO optimization, quality rubric, and multi-article...",
+      "category": "writing",
+      "homepage": "https://github.com/Jeffallan/writing-with-agents",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Jeffallan/writing-with-agents.git",
+        "path": "plugin"
+      }
+    },
+    {
+      "name": "youtube-analytics---automations.app",
+      "description": "Analyze YouTube Studio and authorized channel reports to find what's driving reach, watch time, retention and subscribers. Compare Shorts with long-form carefully, design title and thumbnail...",
+      "category": "marketing",
+      "homepage": "https://github.com/email-marketing-skills-hub/youtube-analytics-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/email-marketing-skills-hub/youtube-analytics-skills.git"
+      }
+    },
+    {
+      "name": "youtube-transcriber",
+      "description": "Transcribe YouTube videos and playlists using browser-based caption extraction — free, no API key needed",
+      "category": "media",
+      "homepage": "https://github.com/MSApps-Mobile/claude-plugins",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MSApps-Mobile/claude-plugins.git",
+        "path": "plugins/youtube-transcriber"
+      }
+    }
+  ]
+}
